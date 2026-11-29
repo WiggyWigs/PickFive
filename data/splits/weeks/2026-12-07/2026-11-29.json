@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-11-29T13:58:29+00:00",
+  "pulled_at": "2026-11-29T22:02:12+00:00",
   "games": [
     {
       "id": 309831,
@@ -82,6 +82,26 @@
       "away_score": null
     },
     {
+      "id": 310091,
+      "league": "NCAAF",
+      "season": 2026,
+      "an_week": 14,
+      "week_id": "2026-12-07",
+      "start_time": "2026-12-05T02:00:00.000Z",
+      "status": "scheduled",
+      "home": "New Mexico Lobos",
+      "away": "North Dakota State Bison",
+      "home_abbr": "UNM",
+      "away_abbr": "NDSU",
+      "line": -7,
+      "home_bets": null,
+      "home_money": null,
+      "away_bets": null,
+      "away_money": null,
+      "home_score": null,
+      "away_score": null
+    },
+    {
       "id": 309833,
       "league": "NCAAF",
       "season": 2026,
@@ -94,10 +114,10 @@
       "home_abbr": "MIA",
       "away_abbr": "WF",
       "line": -3,
-      "home_bets": null,
-      "home_money": null,
-      "away_bets": null,
-      "away_money": null,
+      "home_bets": 77,
+      "home_money": 89,
+      "away_bets": 23,
+      "away_money": 11,
       "home_score": null,
       "away_score": null
     },
@@ -113,7 +133,7 @@
       "away": "Toledo Rockets",
       "home_abbr": "BUFF",
       "away_abbr": "TOL",
-      "line": 7,
+      "line": 7.5,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,
@@ -173,7 +193,7 @@
       "away": "Indiana Hoosiers",
       "home_abbr": "UCLA",
       "away_abbr": "IU",
-      "line": 13.5,
+      "line": 14,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,

@@ -5329,9 +5329,9 @@
     "away_money": 8,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 49,
+    "away_score": 35,
+    "final": true
   },
   "NCAAF:289707": {
     "league": "NCAAF",
@@ -7238,9 +7238,9 @@
     "away_money": 40,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 28,
+    "away_score": 16,
+    "final": true
   },
   "NCAAF:289869": {
     "league": "NCAAF",
@@ -11056,9 +11056,9 @@
     "away_money": 45,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 34,
+    "away_score": 24,
+    "final": true
   },
   "NCAAF:290207": {
     "league": "NCAAF",
@@ -11378,9 +11378,9 @@
     "away_money": 45,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 47,
+    "away_score": 28,
+    "final": true
   },
   "NCAAF:290221": {
     "league": "NCAAF",
@@ -11401,9 +11401,9 @@
     "away_money": 15,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 38,
+    "away_score": 20,
+    "final": true
   },
   "NCAAF:290222": {
     "league": "NCAAF",
@@ -11470,9 +11470,9 @@
     "away_money": 43,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 35,
+    "away_score": 34,
+    "final": true
   },
   "NCAAF:290225": {
     "league": "NCAAF",
@@ -11493,9 +11493,9 @@
     "away_money": 26,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 41,
+    "away_score": 14,
+    "final": true
   },
   "NCAAF:290226": {
     "league": "NCAAF",
@@ -11516,9 +11516,9 @@
     "away_money": 75,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 42,
+    "away_score": 10,
+    "final": true
   },
   "NCAAF:290227": {
     "league": "NCAAF",
@@ -11539,9 +11539,9 @@
     "away_money": 41,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 26,
+    "away_score": 27,
+    "final": true
   },
   "NCAAF:290228": {
     "league": "NCAAF",
@@ -11585,9 +11585,9 @@
     "away_money": 57,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 10,
+    "away_score": 45,
+    "final": true
   },
   "NCAAF:290230": {
     "league": "NCAAF",
@@ -11654,9 +11654,9 @@
     "away_money": 57,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 13,
+    "away_score": 16,
+    "final": true
   },
   "NCAAF:290233": {
     "league": "NCAAF",
@@ -11792,9 +11792,9 @@
     "away_money": 22,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 13,
+    "away_score": 37,
+    "final": true
   },
   "NCAAF:290239": {
     "league": "NCAAF",
@@ -11815,9 +11815,9 @@
     "away_money": 25,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 31,
+    "away_score": 7,
+    "final": true
   },
   "NCAAF:290240": {
     "league": "NCAAF",
@@ -11838,9 +11838,9 @@
     "away_money": 78,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 17,
+    "away_score": 35,
+    "final": true
   },
   "NCAAF:290241": {
     "league": "NCAAF",
@@ -11884,9 +11884,9 @@
     "away_money": null,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 21,
+    "away_score": 25,
+    "final": true
   },
   "NCAAF:290243": {
     "league": "NCAAF",
@@ -12022,9 +12022,9 @@
     "away_money": null,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 31,
+    "away_score": 24,
+    "final": true
   },
   "NCAAF:290249": {
     "league": "NCAAF",
@@ -12091,9 +12091,9 @@
     "away_money": 65,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 38,
+    "away_score": 40,
+    "final": true
   },
   "NCAAF:290252": {
     "league": "NCAAF",
@@ -12137,9 +12137,9 @@
     "away_money": 20,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 23,
+    "away_score": 8,
+    "final": true
   },
   "NCAAF:290254": {
     "league": "NCAAF",
@@ -12206,9 +12206,9 @@
     "away_money": 57,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 21,
+    "away_score": 17,
+    "final": true
   },
   "NCAAF:290257": {
     "league": "NCAAF",
@@ -12252,9 +12252,9 @@
     "away_money": 30,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 63,
+    "away_score": 0,
+    "final": true
   },
   "NCAAF:290259": {
     "league": "NCAAF",
@@ -12298,9 +12298,9 @@
     "away_money": null,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 21,
+    "away_score": 7,
+    "final": true
   },
   "NCAAF:290261": {
     "league": "NCAAF",
@@ -12321,9 +12321,9 @@
     "away_money": 46,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 66,
+    "away_score": 10,
+    "final": true
   },
   "NCAAF:290262": {
     "league": "NCAAF",
@@ -12344,9 +12344,9 @@
     "away_money": null,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 14,
+    "away_score": 28,
+    "final": true
   },
   "NCAAF:290263": {
     "league": "NCAAF",
@@ -12390,9 +12390,9 @@
     "away_money": 45,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 31,
+    "away_score": 34,
+    "final": true
   },
   "NCAAF:290392": {
     "league": "NCAAF",
@@ -12529,9 +12529,9 @@
     "away_money": 75,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 29,
+    "away_score": 52,
+    "final": true
   },
   "NCAAF:290398": {
     "league": "NCAAF",
@@ -12575,9 +12575,9 @@
     "away_money": 27,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 28,
+    "away_score": 49,
+    "final": true
   },
   "NCAAF:309828": {
     "league": "NCAAF",
@@ -12598,9 +12598,9 @@
     "away_money": 39,
     "frozen_at": "2026-11-28T14:18:04+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 20,
+    "away_score": 14,
+    "final": true
   },
   "NCAAF:309829": {
     "league": "NCAAF",

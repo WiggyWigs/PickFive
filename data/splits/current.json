@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-11-29T03:31:03+00:00",
+  "pulled_at": "2026-11-29T13:58:29+00:00",
   "edge_threshold": 15,
   "splash_copied_at": "2026-11-24T19:57:54.066Z",
   "splash_csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSCJ1xEWWQHvRJVkAtSH1OpjCxHtYvk1YXmKSsTspXwu3jkebG81SDs1_NB9ALOnV2zrUMvhwpyy4zi/pub?gid=241224790&single=true&output=csv",
@@ -31,7 +31,8 @@
       "tue_line": -5.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290201,
@@ -59,7 +60,8 @@
       "tue_line": -5.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290825,
@@ -171,7 +173,8 @@
       "tue_line": -14,
       "tue_source": "splits",
       "move": 0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290995,
@@ -227,7 +230,8 @@
       "tue_line": -18.5,
       "tue_source": "splits",
       "move": 1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290207,
@@ -255,7 +259,8 @@
       "tue_line": 7.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290208,
@@ -283,7 +288,8 @@
       "tue_line": 3,
       "tue_source": "splits",
       "move": 0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290211,
@@ -311,7 +317,8 @@
       "tue_line": -1.5,
       "tue_source": "splits",
       "move": 3.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290214,
@@ -339,7 +346,8 @@
       "tue_line": -4.5,
       "tue_source": "splits",
       "move": 1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290996,
@@ -395,7 +403,8 @@
       "tue_line": -3.5,
       "tue_source": "splits",
       "move": 0.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290204,
@@ -423,7 +432,8 @@
       "tue_line": -17.5,
       "tue_source": "splits",
       "move": -2.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290213,
@@ -451,7 +461,8 @@
       "tue_line": 6,
       "tue_source": "splits",
       "move": 0.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290222,
@@ -479,7 +490,8 @@
       "tue_line": 8.5,
       "tue_source": "splits",
       "move": 1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290233,
@@ -507,7 +519,8 @@
       "tue_line": -6.5,
       "tue_source": "splits",
       "move": -0.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290212,
@@ -535,7 +548,8 @@
       "tue_line": 10.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290252,
@@ -563,7 +577,8 @@
       "tue_line": -7.5,
       "tue_source": "splits",
       "move": -2.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290209,
@@ -591,7 +606,8 @@
       "tue_line": -22.5,
       "tue_source": "splits",
       "move": -3.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290218,
@@ -619,7 +635,8 @@
       "tue_line": 4,
       "tue_source": "splits",
       "move": -0.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290223,
@@ -647,7 +664,8 @@
       "tue_line": -5.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290228,
@@ -675,7 +693,8 @@
       "tue_line": 3,
       "tue_source": "splits",
       "move": 0.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290231,
@@ -703,7 +722,8 @@
       "tue_line": -25.5,
       "tue_source": "splits",
       "move": 1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290235,
@@ -731,7 +751,8 @@
       "tue_line": 16.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290247,
@@ -759,7 +780,8 @@
       "tue_line": 24.5,
       "tue_source": "splits",
       "move": 1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290254,
@@ -787,7 +809,8 @@
       "tue_line": -2.5,
       "tue_source": "splits",
       "move": 1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290257,
@@ -815,7 +838,8 @@
       "tue_line": -10.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290263,
@@ -843,7 +867,8 @@
       "tue_line": 3,
       "tue_source": "splits",
       "move": 0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290234,
@@ -871,7 +896,8 @@
       "tue_line": -3,
       "tue_source": "splits",
       "move": -1.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290249,
@@ -899,7 +925,8 @@
       "tue_line": 14.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290210,
@@ -927,7 +954,8 @@
       "tue_line": -1.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290216,
@@ -955,7 +983,8 @@
       "tue_line": -5.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290250,
@@ -983,7 +1012,8 @@
       "tue_line": 5.5,
       "tue_source": "splits",
       "move": 1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290398,
@@ -1011,7 +1041,8 @@
       "tue_line": 3.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 289706,
@@ -1039,7 +1070,8 @@
       "tue_line": -3,
       "tue_source": "splits",
       "move": 0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 289863,
@@ -1067,7 +1099,8 @@
       "tue_line": -11.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290220,
@@ -1095,7 +1128,8 @@
       "tue_line": -2.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290221,
@@ -1123,7 +1157,8 @@
       "tue_line": -3.5,
       "tue_source": "splits",
       "move": -1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290240,
@@ -1151,7 +1186,8 @@
       "tue_line": 6,
       "tue_source": "splits",
       "move": -1.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290251,
@@ -1179,7 +1215,8 @@
       "tue_line": 5.5,
       "tue_source": "splits",
       "move": -1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290261,
@@ -1207,7 +1244,8 @@
       "tue_line": -17.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290397,
@@ -1235,7 +1273,8 @@
       "tue_line": 16.5,
       "tue_source": "splits",
       "move": 2.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290238,
@@ -1263,7 +1302,8 @@
       "tue_line": -3,
       "tue_source": "splits",
       "move": 0.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290256,
@@ -1291,7 +1331,8 @@
       "tue_line": 5.5,
       "tue_source": "splits",
       "move": 1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290260,
@@ -1319,7 +1360,8 @@
       "tue_line": -3.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290206,
@@ -1347,7 +1389,8 @@
       "tue_line": -6.5,
       "tue_source": "splits",
       "move": -0.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290224,
@@ -1375,7 +1418,8 @@
       "tue_line": 7.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290226,
@@ -1403,7 +1447,8 @@
       "tue_line": -15.5,
       "tue_source": "splits",
       "move": -2.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290227,
@@ -1431,7 +1476,8 @@
       "tue_line": 7,
       "tue_source": "splits",
       "move": 0.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290229,
@@ -1459,7 +1505,8 @@
       "tue_line": 7,
       "tue_source": "splits",
       "move": -2.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290232,
@@ -1487,7 +1534,8 @@
       "tue_line": -3,
       "tue_source": "splits",
       "move": 0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290239,
@@ -1515,7 +1563,8 @@
       "tue_line": -14.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290248,
@@ -1543,7 +1592,8 @@
       "tue_line": -4.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290262,
@@ -1571,7 +1621,8 @@
       "tue_line": -2.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290258,
@@ -1599,7 +1650,8 @@
       "tue_line": -35.5,
       "tue_source": "splits",
       "move": -0.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290253,
@@ -1627,7 +1679,8 @@
       "tue_line": -3.5,
       "tue_source": "splits",
       "move": 1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290242,
@@ -1655,7 +1708,8 @@
       "tue_line": 3.5,
       "tue_source": "splits",
       "move": -1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290264,
@@ -1683,7 +1737,8 @@
       "tue_line": -2.5,
       "tue_source": "splits",
       "move": 1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 309827,
@@ -1711,7 +1766,8 @@
       "tue_line": 21,
       "tue_source": "splits",
       "move": 0.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290243,
@@ -1720,7 +1776,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-28T23:15:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Oklahoma State Cowboys",
       "away": "Kansas Jayhawks",
       "home_abbr": "OKST",
@@ -1731,7 +1787,7 @@
       "away_bets": 25,
       "away_money": 13,
       "home_score": 49,
-      "away_score": 41,
+      "away_score": 47,
       "frozen_at": "2026-11-28T14:18:04+00:00",
       "frozen_for": "lock",
       "splash_line": -6.5,
@@ -1739,7 +1795,8 @@
       "tue_line": -6.5,
       "tue_source": "splits",
       "move": 0.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 309828,
@@ -1767,7 +1824,8 @@
       "tue_line": -2.5,
       "tue_source": "splits",
       "move": -0.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290219,
@@ -1776,7 +1834,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T00:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Vanderbilt Commodores",
       "away": "Tennessee Volunteers",
       "home_abbr": "VAN",
@@ -1795,7 +1853,8 @@
       "tue_line": 13.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290225,
@@ -1823,7 +1882,8 @@
       "tue_line": -22.5,
       "tue_source": "splits",
       "move": -1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290237,
@@ -1832,7 +1892,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T00:30:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "California Golden Bears",
       "away": "Pittsburgh Panthers",
       "home_abbr": "CAL",
@@ -1842,7 +1902,7 @@
       "home_money": null,
       "away_bets": null,
       "away_money": null,
-      "home_score": 20,
+      "home_score": 41,
       "away_score": 17,
       "frozen_at": "2026-11-28T14:18:04+00:00",
       "frozen_for": "lock",
@@ -1851,7 +1911,8 @@
       "tue_line": 9.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290245,
@@ -1860,7 +1921,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T00:30:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Alabama Crimson Tide",
       "away": "Auburn Tigers",
       "home_abbr": "BAMA",
@@ -1871,7 +1932,7 @@
       "away_bets": 64,
       "away_money": 70,
       "home_score": 23,
-      "away_score": 21,
+      "away_score": 30,
       "frozen_at": "2026-11-28T14:18:04+00:00",
       "frozen_for": "lock",
       "splash_line": -15.5,
@@ -1879,7 +1940,8 @@
       "tue_line": -15.5,
       "tue_source": "splits",
       "move": 1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290246,
@@ -1888,7 +1950,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T00:30:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Oregon Ducks",
       "away": "Washington Huskies",
       "home_abbr": "ORE",
@@ -1898,8 +1960,8 @@
       "home_money": 81,
       "away_bets": 41,
       "away_money": 19,
-      "home_score": 13,
-      "away_score": 27,
+      "home_score": 27,
+      "away_score": 33,
       "frozen_at": "2026-11-28T14:18:04+00:00",
       "frozen_for": "lock",
       "splash_line": -14.5,
@@ -1907,7 +1969,8 @@
       "tue_line": -14,
       "tue_source": "splits",
       "move": 0.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290236,
@@ -1916,7 +1979,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T02:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "UNLV Rebels",
       "away": "Nevada Wolf Pack",
       "home_abbr": "UNLV",
@@ -1926,8 +1989,8 @@
       "home_money": null,
       "away_bets": null,
       "away_money": null,
-      "home_score": 17,
-      "away_score": 7,
+      "home_score": 34,
+      "away_score": 14,
       "frozen_at": "2026-11-28T14:18:04+00:00",
       "frozen_for": "lock",
       "splash_line": -5.5,
@@ -1935,7 +1998,8 @@
       "tue_line": -5.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290241,
@@ -1944,7 +2008,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T02:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Arizona Wildcats",
       "away": "Arizona State Sun Devils",
       "home_abbr": "ARI",
@@ -1954,8 +2018,8 @@
       "home_money": 76,
       "away_bets": 36,
       "away_money": 24,
-      "home_score": 35,
-      "away_score": 7,
+      "home_score": 42,
+      "away_score": 21,
       "frozen_at": "2026-11-28T14:18:04+00:00",
       "frozen_for": "lock",
       "splash_line": -9.5,
@@ -1963,7 +2027,8 @@
       "tue_line": -9,
       "tue_source": "splits",
       "move": 0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290230,
@@ -1972,7 +2037,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T02:30:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Houston Cougars",
       "away": "Baylor Bears",
       "home_abbr": "HOU",
@@ -1982,8 +2047,8 @@
       "home_money": 71,
       "away_bets": 16,
       "away_money": 29,
-      "home_score": 14,
-      "away_score": 6,
+      "home_score": 30,
+      "away_score": 27,
       "frozen_at": "2026-11-28T14:18:04+00:00",
       "frozen_for": "lock",
       "splash_line": -5.5,
@@ -1991,7 +2056,8 @@
       "tue_line": -4.5,
       "tue_source": "splits",
       "move": 1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 309829,
@@ -2000,7 +2066,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T02:30:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Utah State Aggies",
       "away": "Texas State Bobcats",
       "home_abbr": "USU",
@@ -2010,8 +2076,8 @@
       "home_money": 70,
       "away_bets": 57,
       "away_money": 30,
-      "home_score": 3,
-      "away_score": 3,
+      "home_score": 37,
+      "away_score": 31,
       "frozen_at": "2026-11-28T14:18:04+00:00",
       "frozen_for": "lock",
       "splash_line": 6.5,
@@ -2019,7 +2085,8 @@
       "tue_line": 7,
       "tue_source": "splits",
       "move": 0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 309830,
@@ -2028,7 +2095,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T03:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Fresno State Bulldogs",
       "away": "Oregon State Beavers",
       "home_abbr": "FRES",
@@ -2038,8 +2105,8 @@
       "home_money": 37,
       "away_bets": 46,
       "away_money": 63,
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 10,
+      "away_score": 38,
       "frozen_at": "2026-11-28T14:18:04+00:00",
       "frozen_for": "lock",
       "splash_line": -2.5,
@@ -2047,7 +2114,8 @@
       "tue_line": -3,
       "tue_source": "splits",
       "move": 0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290244,
@@ -2056,7 +2124,7 @@
       "an_week": 13,
       "week_id": "2026-11-30",
       "start_time": "2026-11-29T04:00:00.000Z",
-      "status": "scheduled",
+      "status": "complete",
       "home": "Hawai'i Warriors",
       "away": "Sacramento State Hornets",
       "home_abbr": "HAW",
@@ -2066,8 +2134,8 @@
       "home_money": null,
       "away_bets": null,
       "away_money": null,
-      "home_score": null,
-      "away_score": null,
+      "home_score": 16,
+      "away_score": 13,
       "frozen_at": "2026-11-28T14:18:04+00:00",
       "frozen_for": "lock",
       "splash_line": -13.5,
@@ -2075,7 +2143,8 @@
       "tue_line": -13.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 290997,
@@ -2383,6 +2452,240 @@
       "tue_line": -3,
       "tue_source": "splits",
       "move": 0,
+      "flag": null
+    },
+    {
+      "id": 309831,
+      "league": "NCAAF",
+      "season": 2026,
+      "an_week": 14,
+      "week_id": "2026-12-07",
+      "start_time": "2026-12-04T23:00:00.000Z",
+      "status": "scheduled",
+      "home": "Liberty Flames",
+      "away": "Jacksonville State Gamecocks",
+      "home_abbr": "LIB",
+      "away_abbr": "JVST",
+      "line": -13.5,
+      "home_bets": null,
+      "home_money": null,
+      "away_bets": null,
+      "away_money": null,
+      "home_score": null,
+      "away_score": null,
+      "splash_line": null,
+      "dk_at_splash": null,
+      "tue_line": null,
+      "tue_source": null,
+      "move": null,
+      "flag": null
+    },
+    {
+      "id": 310022,
+      "league": "NCAAF",
+      "season": 2026,
+      "an_week": 14,
+      "week_id": "2026-12-07",
+      "start_time": "2026-12-05T00:00:00.000Z",
+      "status": "scheduled",
+      "home": "Georgia Southern Eagles",
+      "away": "Louisiana Tech Bulldogs",
+      "home_abbr": "GASO",
+      "away_abbr": "LT",
+      "line": -3.5,
+      "home_bets": null,
+      "home_money": null,
+      "away_bets": null,
+      "away_money": null,
+      "home_score": null,
+      "away_score": null,
+      "splash_line": null,
+      "dk_at_splash": null,
+      "tue_line": null,
+      "tue_source": null,
+      "move": null,
+      "flag": null
+    },
+    {
+      "id": 309832,
+      "league": "NCAAF",
+      "season": 2026,
+      "an_week": 14,
+      "week_id": "2026-12-07",
+      "start_time": "2026-12-05T01:00:00.000Z",
+      "status": "scheduled",
+      "home": "Boise State Broncos",
+      "away": "San Diego State Aztecs",
+      "home_abbr": "BOISE",
+      "away_abbr": "SDSU",
+      "line": -16.5,
+      "home_bets": null,
+      "home_money": null,
+      "away_bets": null,
+      "away_money": null,
+      "home_score": null,
+      "away_score": null,
+      "splash_line": null,
+      "dk_at_splash": null,
+      "tue_line": null,
+      "tue_source": null,
+      "move": null,
+      "flag": null
+    },
+    {
+      "id": 309973,
+      "league": "NCAAF",
+      "season": 2026,
+      "an_week": 14,
+      "week_id": "2026-12-07",
+      "start_time": "2026-12-05T01:00:00.000Z",
+      "status": "scheduled",
+      "home": "Utah Utes",
+      "away": "Texas Tech Red Raiders",
+      "home_abbr": "UTAH",
+      "away_abbr": "TTU",
+      "line": -2.5,
+      "home_bets": null,
+      "home_money": null,
+      "away_bets": null,
+      "away_money": null,
+      "home_score": null,
+      "away_score": null,
+      "splash_line": null,
+      "dk_at_splash": null,
+      "tue_line": null,
+      "tue_source": null,
+      "move": null,
+      "flag": null
+    },
+    {
+      "id": 309833,
+      "league": "NCAAF",
+      "season": 2026,
+      "an_week": 14,
+      "week_id": "2026-12-07",
+      "start_time": "2026-12-05T17:00:00.000Z",
+      "status": "scheduled",
+      "home": "Miami (FL) Hurricanes",
+      "away": "Wake Forest Demon Deacons",
+      "home_abbr": "MIA",
+      "away_abbr": "WF",
+      "line": -3,
+      "home_bets": null,
+      "home_money": null,
+      "away_bets": null,
+      "away_money": null,
+      "home_score": null,
+      "away_score": null,
+      "splash_line": null,
+      "dk_at_splash": null,
+      "tue_line": null,
+      "tue_source": null,
+      "move": null,
+      "flag": null
+    },
+    {
+      "id": 309978,
+      "league": "NCAAF",
+      "season": 2026,
+      "an_week": 14,
+      "week_id": "2026-12-07",
+      "start_time": "2026-12-05T17:00:00.000Z",
+      "status": "scheduled",
+      "home": "Buffalo Bulls",
+      "away": "Toledo Rockets",
+      "home_abbr": "BUFF",
+      "away_abbr": "TOL",
+      "line": 7,
+      "home_bets": null,
+      "home_money": null,
+      "away_bets": null,
+      "away_money": null,
+      "home_score": null,
+      "away_score": null,
+      "splash_line": null,
+      "dk_at_splash": null,
+      "tue_line": null,
+      "tue_source": null,
+      "move": null,
+      "flag": null
+    },
+    {
+      "id": 309985,
+      "league": "NCAAF",
+      "season": 2026,
+      "an_week": 14,
+      "week_id": "2026-12-07",
+      "start_time": "2026-12-05T21:00:00.000Z",
+      "status": "scheduled",
+      "home": "Georgia Bulldogs",
+      "away": "Texas Longhorns",
+      "home_abbr": "UGA",
+      "away_abbr": "TEX",
+      "line": -9.5,
+      "home_bets": null,
+      "home_money": null,
+      "away_bets": null,
+      "away_money": null,
+      "home_score": null,
+      "away_score": null,
+      "splash_line": null,
+      "dk_at_splash": null,
+      "tue_line": null,
+      "tue_source": null,
+      "move": null,
+      "flag": null
+    },
+    {
+      "id": 310024,
+      "league": "NCAAF",
+      "season": 2026,
+      "an_week": 14,
+      "week_id": "2026-12-07",
+      "start_time": "2026-12-06T01:00:00.000Z",
+      "status": "scheduled",
+      "home": "UTSA Roadrunners",
+      "away": "North Texas Mean Green",
+      "home_abbr": "UTSA",
+      "away_abbr": "UNT",
+      "line": -7.5,
+      "home_bets": null,
+      "home_money": null,
+      "away_bets": null,
+      "away_money": null,
+      "home_score": null,
+      "away_score": null,
+      "splash_line": null,
+      "dk_at_splash": null,
+      "tue_line": null,
+      "tue_source": null,
+      "move": null,
+      "flag": null
+    },
+    {
+      "id": 310055,
+      "league": "NCAAF",
+      "season": 2026,
+      "an_week": 14,
+      "week_id": "2026-12-07",
+      "start_time": "2026-12-06T01:00:00.000Z",
+      "status": "scheduled",
+      "home": "UCLA Bruins",
+      "away": "Indiana Hoosiers",
+      "home_abbr": "UCLA",
+      "away_abbr": "IU",
+      "line": 13.5,
+      "home_bets": null,
+      "home_money": null,
+      "away_bets": null,
+      "away_money": null,
+      "home_score": null,
+      "away_score": null,
+      "splash_line": null,
+      "dk_at_splash": null,
+      "tue_line": null,
+      "tue_source": null,
+      "move": null,
       "flag": null
     }
   ]

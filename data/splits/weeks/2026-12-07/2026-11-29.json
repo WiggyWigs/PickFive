@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-11-29T22:02:12+00:00",
+  "pulled_at": "2026-11-30T03:58:53+00:00",
   "games": [
     {
       "id": 309831,
@@ -33,7 +33,7 @@
       "away": "Louisiana Tech Bulldogs",
       "home_abbr": "GASO",
       "away_abbr": "LT",
-      "line": -3.5,
+      "line": -3,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,
@@ -74,10 +74,10 @@
       "home_abbr": "UTAH",
       "away_abbr": "TTU",
       "line": -2.5,
-      "home_bets": null,
-      "home_money": null,
-      "away_bets": null,
-      "away_money": null,
+      "home_bets": 82,
+      "home_money": 92,
+      "away_bets": 18,
+      "away_money": 8,
       "home_score": null,
       "away_score": null
     },
@@ -114,10 +114,10 @@
       "home_abbr": "MIA",
       "away_abbr": "WF",
       "line": -3,
-      "home_bets": 77,
-      "home_money": 89,
-      "away_bets": 23,
-      "away_money": 11,
+      "home_bets": 70,
+      "home_money": 77,
+      "away_bets": 30,
+      "away_money": 23,
       "home_score": null,
       "away_score": null
     },

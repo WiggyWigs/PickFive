@@ -3040,5 +3040,140 @@
     "payout": 0.0,
     "net": -20.0,
     "type": "wager"
+  },
+  {
+    "date": "11/25/2026",
+    "name": "Billy",
+    "bet": "Thanksgiving Bank Builder Seed",
+    "bet_amount": 20.0,
+    "payout": 0.0,
+    "net": -20.0,
+    "type": "wager"
+  },
+  {
+    "date": "11/25/2026",
+    "name": "Robert",
+    "bet": "Thanksgiving Bank Builder Seed",
+    "bet_amount": 20.0,
+    "payout": 0.0,
+    "net": -20.0,
+    "type": "wager"
+  },
+  {
+    "date": "11/25/2026",
+    "name": "Carlos",
+    "bet": "Thanksgiving Bank Builder Seed",
+    "bet_amount": 20.0,
+    "payout": 0.0,
+    "net": -20.0,
+    "type": "wager"
+  },
+  {
+    "date": "11/26/2026",
+    "name": "Billy",
+    "bet": "Thanksgiving Bank Builder 1",
+    "bet_amount": 17.0,
+    "payout": 29.14,
+    "net": 12.14,
+    "type": "wager"
+  },
+  {
+    "date": "11/26/2026",
+    "name": "Carlos",
+    "bet": "Thanksgiving Bank Builder 1",
+    "bet_amount": 17.0,
+    "payout": 29.14,
+    "net": 12.14,
+    "type": "wager"
+  },
+  {
+    "date": "11/26/2026",
+    "name": "Robert",
+    "bet": "Thanksgiving Bank Builder 1",
+    "bet_amount": 17.0,
+    "payout": 29.14,
+    "net": 12.14,
+    "type": "wager"
+  },
+  {
+    "date": "11/26/2026",
+    "name": "Kevin",
+    "bet": "Thanksgiving Bank Builder 1",
+    "bet_amount": 17.0,
+    "payout": 29.14,
+    "net": 12.14,
+    "type": "wager"
+  },
+  {
+    "date": "11/26/2026",
+    "name": "Billy",
+    "bet": "Thanksgiving Bank Builder 2",
+    "bet_amount": 29.14,
+    "payout": 0.0,
+    "net": -29.14,
+    "type": "wager"
+  },
+  {
+    "date": "11/26/2026",
+    "name": "Carlos",
+    "bet": "Thanksgiving Bank Builder 2",
+    "bet_amount": 29.14,
+    "payout": 0.0,
+    "net": -29.14,
+    "type": "wager"
+  },
+  {
+    "date": "11/26/2026",
+    "name": "Robert",
+    "bet": "Thanksgiving Bank Builder 2",
+    "bet_amount": 29.14,
+    "payout": 0.0,
+    "net": -29.14,
+    "type": "wager"
+  },
+  {
+    "date": "11/26/2026",
+    "name": "Kevin",
+    "bet": "Thanksgiving Bank Builder 2",
+    "bet_amount": 29.14,
+    "payout": 0.0,
+    "net": -29.14,
+    "type": "wager"
+  },
+  {
+    "date": "11/27/2026",
+    "name": "Carlos",
+    "bet": "Black Friday Parlay",
+    "bet_amount": 20.0,
+    "payout": 0.0,
+    "net": -20.0,
+    "type": "wager"
+  },
+  {
+    "date": "11/27/2026",
+    "name": "Billy",
+    "bet": "Iowa -3.5 & Wisconsin ML",
+    "bet_amount": 20.0,
+    "payout": 49.41,
+    "net": 29.41,
+    "type": "wager"
+  },
+  {
+    "date": "11/28/2026",
+    "name": "Carlos",
+    "bet": "Black Friday Parlay Repeat",
+    "bet_amount": 20.0,
+    "payout": 0.0,
+    "net": -20.0,
+    "type": "wager"
+  },
+  {
+    "date": "11/28/2026",
+    "name": "Billy",
+    "bet": "Tennessee -13.5 & Indiana -23.5",
+    "bet_amount": 20.0,
+    "payout": 72.27,
+    "net": 52.27,
+    "type": "wager"
   }
 ]

@@ -162,9 +162,19 @@ def tuesday_lines(week_id):
     run on that Tuesday, never overwritten - else from that day's snapshot."""
     tuesday = (datetime.fromisoformat(week_id) - timedelta(days=6)).date().isoformat()
     snap = load_json(SPLITS_DIR / "weeks" / week_id / f"{tuesday}.json", {})
-    own = {f"{g['league']}:{g['id']}": g.get("line") for g in snap.get("games", [])}
-    own.update({k: v["line"] for k, v in load_json(TUESDAY_STORE, {}).items() if v.get("week_id") == week_id})
+    own = {f"{g['league']}:{g['id']}": (g.get("line"), g.get("home"), g.get("away")) for g in snap.get("games", [])}
+    own.update({k: (v["line"], v.get("home"), v.get("away")) for k, v in load_json(TUESDAY_STORE, {}).items() if v.get("week_id") == week_id})
     return own
+
+
+def in_current_orientation(game, line, then_home, then_away):
+    """Lines are the HOME team's spread. Neutral-site games (conference championships,
+    say) can swap home and away in the feed between Tuesday and now, which flips the
+    sign of the same number: Indiana at UCLA +14 on Tuesday is UCLA at Indiana -14
+    later. Re-express a saved line from the home team it was saved under to today's."""
+    if line is not None and then_home and then_away and then_home != game["home"] and then_away == game["home"]:
+        return -line
+    return line
 
 
 def record_tuesday_lines(games, now):
@@ -193,8 +203,10 @@ def tuesday_line(game, cache):
     wk = game["week_id"]
     if wk not in cache:
         cache[wk] = tuesday_lines(wk)
-    line = cache[wk].get(f"{game['league']}:{game['id']}")
-    return (line, "splits") if line is not None else (None, None)
+    info = cache[wk].get(f"{game['league']}:{game['id']}")
+    if info is None or info[0] is None:
+        return (None, None)
+    return (in_current_orientation(game, *info), "splits")
 
 
 # --- Splash (contest) lines -------------------------------------------------
@@ -516,18 +528,30 @@ def main():
     baseline = load_json(baseline_path, {})
     if splash_copied_at and baseline.get("copied_at") != splash_copied_at:
         baseline = {"copied_at": splash_copied_at, "captured_at": now.isoformat(timespec="seconds"), "lines": {}}
+    cache = {}
     for g in games:
         key = f"{g['league']}:{g['id']}"
         if g["splash_line"] is not None and g["line"] is not None and key not in baseline.get("lines", {}):
             baseline.setdefault("lines", {})[key] = g["line"]
-        g["dk_at_splash"] = baseline.get("lines", {}).get(key) if g["splash_line"] is not None else None
+            baseline.setdefault("teams", {})[key] = [g["home"], g["away"]]
+        dk = baseline.get("lines", {}).get(key) if g["splash_line"] is not None else None
+        # Which team was home when it was saved: remembered with it, else this week's
+        # Tuesday record of the game (baselines saved before teams were kept)
+        teams = baseline.get("teams", {}).get(key)
+        if teams is None:
+            cache.setdefault(g["week_id"], tuesday_lines(g["week_id"]))
+            info = cache[g["week_id"]].get(key)
+            teams = [info[1], info[2]] if info else [None, None]
+        g["dk_at_splash"] = in_current_orientation(g, dk, *teams)
+        # A Splash number far from DraftKings' is usually a typo (sign flipped): say so in the log
+        if g["splash_line"] is not None and g["line"] is not None and abs(g["splash_line"] - g["line"]) >= 7:
+            print(f"WARNING: Splash line {g['splash_line']:+g} vs DraftKings {g['line']:+g} for {g['away']} @ {g['home']} - check the sign")
     if splash_copied_at:
         baseline_path.write_text(json.dumps(baseline, indent=2) + "\n")
 
     # 3. Market move + sharp flag. The move is DraftKings now vs DraftKings'
     # Tuesday line (the first Pull Splits run you start on Tuesday), falling back to
     # DraftKings when the Splash lines came in.
-    cache = {}
     for g in games:
         g["tue_line"], g["tue_source"] = tuesday_line(g, cache)
         base = next((b for b in (g["tue_line"], g["dk_at_splash"]) if b is not None), None)

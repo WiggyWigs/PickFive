@@ -6700,6 +6700,18 @@
     "home": "Fresno State Bulldogs",
     "start_time": "2026-11-29T03:00:00.000Z"
   },
+  "NCAAF:309831": {
+    "line": -11.5,
+    "home_bets": 54,
+    "home_money": 49,
+    "away_bets": 46,
+    "away_money": 51,
+    "frozen_at": "2026-12-04T20:21:36+00:00",
+    "frozen_for": "kickoff",
+    "away": "Jacksonville State Gamecocks",
+    "home": "Liberty Flames",
+    "start_time": "2026-12-04T23:00:00.000Z"
+  },
   "NFL:290805": {
     "line": -8.5,
     "home_bets": 54,

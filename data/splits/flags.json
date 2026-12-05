@@ -175,8 +175,8 @@
     "edge": 18,
     "side_move": -2.5,
     "side_line": -9.5,
-    "result": null,
-    "home_score": null,
-    "away_score": null
+    "result": "L",
+    "home_score": 30,
+    "away_score": 27
   }
 }

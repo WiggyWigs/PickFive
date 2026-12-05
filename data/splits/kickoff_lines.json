@@ -6724,6 +6724,18 @@
     "home": "Boise State Broncos",
     "start_time": "2026-12-05T01:00:00.000Z"
   },
+  "NCAAF:309833": {
+    "line": -3,
+    "home_bets": 58,
+    "home_money": 69,
+    "away_bets": 42,
+    "away_money": 31,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "Wake Forest Demon Deacons",
+    "home": "Miami (FL) Hurricanes",
+    "start_time": "2026-12-05T17:00:00.000Z"
+  },
   "NCAAF:309973": {
     "line": -1.5,
     "home_bets": 63,
@@ -6736,6 +6748,30 @@
     "home": "Utah Utes",
     "start_time": "2026-12-05T01:00:00.000Z"
   },
+  "NCAAF:309978": {
+    "line": 7.5,
+    "home_bets": 59,
+    "home_money": 65,
+    "away_bets": 41,
+    "away_money": 35,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "Toledo Rockets",
+    "home": "Buffalo Bulls",
+    "start_time": "2026-12-05T17:00:00.000Z"
+  },
+  "NCAAF:309985": {
+    "line": -8.5,
+    "home_bets": 54,
+    "home_money": 70,
+    "away_bets": 46,
+    "away_money": 30,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "Texas Longhorns",
+    "home": "Georgia Bulldogs",
+    "start_time": "2026-12-05T21:00:00.000Z"
+  },
   "NCAAF:310022": {
     "line": -3.5,
     "home_bets": 55,
@@ -6747,6 +6783,30 @@
     "away": "Louisiana Tech Bulldogs",
     "home": "Georgia Southern Eagles",
     "start_time": "2026-12-05T00:00:00.000Z"
+  },
+  "NCAAF:310024": {
+    "line": -4.5,
+    "home_bets": 59,
+    "home_money": 72,
+    "away_bets": 41,
+    "away_money": 28,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "North Texas Mean Green",
+    "home": "UTSA Roadrunners",
+    "start_time": "2026-12-06T01:00:00.000Z"
+  },
+  "NCAAF:310055": {
+    "line": -14,
+    "home_bets": 48,
+    "home_money": 59,
+    "away_bets": 52,
+    "away_money": 41,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "UCLA Bruins",
+    "home": "Indiana Hoosiers",
+    "start_time": "2026-12-06T01:00:00.000Z"
   },
   "NCAAF:310091": {
     "line": -9.5,
@@ -8330,6 +8390,162 @@
     "away": "Kansas City Chiefs",
     "home": "Los Angeles Rams",
     "start_time": "2026-12-04T01:15:00.000Z"
+  },
+  "NFL:291009": {
+    "line": -6,
+    "home_bets": 79,
+    "home_money": 84,
+    "away_bets": 21,
+    "away_money": 16,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "Los Angeles Chargers",
+    "home": "Tampa Bay Buccaneers",
+    "start_time": "2026-12-06T18:00:00.000Z"
+  },
+  "NFL:291010": {
+    "line": 3.5,
+    "home_bets": 21,
+    "home_money": 33,
+    "away_bets": 79,
+    "away_money": 67,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "Washington Commanders",
+    "home": "Tennessee Titans",
+    "start_time": "2026-12-06T18:00:00.000Z"
+  },
+  "NFL:291011": {
+    "line": 7,
+    "home_bets": 37,
+    "home_money": 48,
+    "away_bets": 63,
+    "away_money": 52,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "Cincinnati Bengals",
+    "home": "Cleveland Browns",
+    "start_time": "2026-12-06T18:00:00.000Z"
+  },
+  "NFL:291012": {
+    "line": 6.5,
+    "home_bets": 14,
+    "home_money": 9,
+    "away_bets": 86,
+    "away_money": 91,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "Detroit Lions",
+    "home": "Atlanta Falcons",
+    "start_time": "2026-12-06T18:00:00.000Z"
+  },
+  "NFL:291013": {
+    "line": -3,
+    "home_bets": 54,
+    "home_money": 49,
+    "away_bets": 46,
+    "away_money": 51,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "Jacksonville Jaguars",
+    "home": "Chicago Bears",
+    "start_time": "2026-12-06T18:00:00.000Z"
+  },
+  "NFL:291014": {
+    "line": 6.5,
+    "home_bets": 33,
+    "home_money": 27,
+    "away_bets": 67,
+    "away_money": 73,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "San Francisco 49ers",
+    "home": "New York Giants",
+    "start_time": "2026-12-06T18:00:00.000Z"
+  },
+  "NFL:291015": {
+    "line": 5.5,
+    "home_bets": 14,
+    "home_money": 11,
+    "away_bets": 86,
+    "away_money": 89,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "Green Bay Packers",
+    "home": "New Orleans Saints",
+    "start_time": "2026-12-06T18:00:00.000Z"
+  },
+  "NFL:291016": {
+    "line": -16.5,
+    "home_bets": 63,
+    "home_money": 79,
+    "away_bets": 37,
+    "away_money": 21,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "Miami Dolphins",
+    "home": "Denver Broncos",
+    "start_time": "2026-12-06T21:05:00.000Z"
+  },
+  "NFL:291017": {
+    "line": 3.5,
+    "home_bets": 22,
+    "home_money": 21,
+    "away_bets": 78,
+    "away_money": 79,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "Philadelphia Eagles",
+    "home": "Arizona Cardinals",
+    "start_time": "2026-12-06T21:05:00.000Z"
+  },
+  "NFL:291018": {
+    "line": 8.5,
+    "home_bets": 30,
+    "home_money": 18,
+    "away_bets": 70,
+    "away_money": 82,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "Buffalo Bills",
+    "home": "New England Patriots",
+    "start_time": "2026-12-06T21:25:00.000Z"
+  },
+  "NFL:291019": {
+    "line": -7,
+    "home_bets": 60,
+    "home_money": 54,
+    "away_bets": 40,
+    "away_money": 46,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "Carolina Panthers",
+    "home": "Minnesota Vikings",
+    "start_time": "2026-12-06T21:25:00.000Z"
+  },
+  "NFL:291020": {
+    "line": 1.5,
+    "home_bets": 43,
+    "home_money": 41,
+    "away_bets": 57,
+    "away_money": 59,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "Houston Texans",
+    "home": "Pittsburgh Steelers",
+    "start_time": "2026-12-07T01:20:00.000Z"
+  },
+  "NFL:291021": {
+    "line": -6.5,
+    "home_bets": 33,
+    "home_money": 27,
+    "away_bets": 67,
+    "away_money": 73,
+    "frozen_at": "2026-12-05T08:50:02+00:00",
+    "frozen_for": "lock",
+    "away": "Dallas Cowboys",
+    "home": "Seattle Seahawks",
+    "start_time": "2026-12-08T01:15:00.000Z"
   },
   "NFL:291123": {
     "line": 3,

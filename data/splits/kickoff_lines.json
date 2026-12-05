@@ -6712,6 +6712,54 @@
     "home": "Liberty Flames",
     "start_time": "2026-12-04T23:00:00.000Z"
   },
+  "NCAAF:309832": {
+    "line": -17.5,
+    "home_bets": 57,
+    "home_money": 74,
+    "away_bets": 43,
+    "away_money": 26,
+    "frozen_at": "2026-12-04T23:39:21+00:00",
+    "frozen_for": "kickoff",
+    "away": "San Diego State Aztecs",
+    "home": "Boise State Broncos",
+    "start_time": "2026-12-05T01:00:00.000Z"
+  },
+  "NCAAF:309973": {
+    "line": -1.5,
+    "home_bets": 63,
+    "home_money": 49,
+    "away_bets": 37,
+    "away_money": 51,
+    "frozen_at": "2026-12-04T23:39:21+00:00",
+    "frozen_for": "kickoff",
+    "away": "Texas Tech Red Raiders",
+    "home": "Utah Utes",
+    "start_time": "2026-12-05T01:00:00.000Z"
+  },
+  "NCAAF:310022": {
+    "line": -3.5,
+    "home_bets": 55,
+    "home_money": 55,
+    "away_bets": 45,
+    "away_money": 45,
+    "frozen_at": "2026-12-04T23:39:21+00:00",
+    "frozen_for": "kickoff",
+    "away": "Louisiana Tech Bulldogs",
+    "home": "Georgia Southern Eagles",
+    "start_time": "2026-12-05T00:00:00.000Z"
+  },
+  "NCAAF:310091": {
+    "line": -9.5,
+    "home_bets": 38,
+    "home_money": 56,
+    "away_bets": 62,
+    "away_money": 44,
+    "frozen_at": "2026-12-04T23:39:21+00:00",
+    "frozen_for": "kickoff",
+    "away": "North Dakota State Bison",
+    "home": "New Mexico Lobos",
+    "start_time": "2026-12-05T02:00:00.000Z"
+  },
   "NFL:290805": {
     "line": -8.5,
     "home_bets": 54,

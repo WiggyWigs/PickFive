@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-05T17:47:41+00:00",
+  "pulled_at": "2026-12-05T21:45:39+00:00",
   "games": [
     {
       "id": 291008,
@@ -426,7 +426,7 @@
       "an_week": 14,
       "week_id": "2026-12-07",
       "start_time": "2026-12-05T17:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Miami (FL) Hurricanes",
       "away": "Wake Forest Demon Deacons",
       "home_abbr": "MIA",
@@ -436,8 +436,8 @@
       "home_money": 69,
       "away_bets": 42,
       "away_money": 31,
-      "home_score": 7,
-      "away_score": 10,
+      "home_score": 31,
+      "away_score": 34,
       "frozen_at": "2026-12-05T08:50:02+00:00",
       "frozen_for": "lock"
     },
@@ -448,7 +448,7 @@
       "an_week": 14,
       "week_id": "2026-12-07",
       "start_time": "2026-12-05T17:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Buffalo Bulls",
       "away": "Toledo Rockets",
       "home_abbr": "BUFF",
@@ -458,8 +458,8 @@
       "home_money": 65,
       "away_bets": 41,
       "away_money": 35,
-      "home_score": 0,
-      "away_score": 7,
+      "home_score": 16,
+      "away_score": 17,
       "frozen_at": "2026-12-05T08:50:02+00:00",
       "frozen_for": "lock"
     },
@@ -470,7 +470,7 @@
       "an_week": 14,
       "week_id": "2026-12-07",
       "start_time": "2026-12-05T21:00:00.000Z",
-      "status": "scheduled",
+      "status": "inprogress",
       "home": "Georgia Bulldogs",
       "away": "Texas Longhorns",
       "home_abbr": "UGA",
@@ -480,8 +480,8 @@
       "home_money": 70,
       "away_bets": 46,
       "away_money": 30,
-      "home_score": null,
-      "away_score": null,
+      "home_score": 10,
+      "away_score": 0,
       "frozen_at": "2026-12-05T08:50:02+00:00",
       "frozen_for": "lock"
     },

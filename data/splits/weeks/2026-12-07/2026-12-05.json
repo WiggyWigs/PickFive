@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-05T21:45:39+00:00",
+  "pulled_at": "2026-12-06T00:47:51+00:00",
   "games": [
     {
       "id": 291008,
@@ -480,8 +480,8 @@
       "home_money": 70,
       "away_bets": 46,
       "away_money": 30,
-      "home_score": 10,
-      "away_score": 0,
+      "home_score": 34,
+      "away_score": 17,
       "frozen_at": "2026-12-05T08:50:02+00:00",
       "frozen_for": "lock"
     },

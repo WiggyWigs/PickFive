@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-06T08:35:53+00:00",
+  "pulled_at": "2026-12-06T17:41:23+00:00",
   "edge_threshold": 15,
   "splash_copied_at": "2026-12-02T00:40:07.914Z",
   "splash_csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSCJ1xEWWQHvRJVkAtSH1OpjCxHtYvk1YXmKSsTspXwu3jkebG81SDs1_NB9ALOnV2zrUMvhwpyy4zi/pub?gid=241224790&single=true&output=csv",
@@ -59,7 +59,8 @@
       "tue_line": -13.5,
       "tue_source": "splits",
       "move": 2.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 310022,
@@ -87,7 +88,8 @@
       "tue_line": -2.5,
       "tue_source": "splits",
       "move": -1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 309832,
@@ -115,7 +117,8 @@
       "tue_line": -16.5,
       "tue_source": "splits",
       "move": -1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 309973,
@@ -143,7 +146,8 @@
       "tue_line": -2.5,
       "tue_source": "splits",
       "move": 1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 310091,
@@ -178,7 +182,8 @@
         "edge": 18,
         "side_move": -2.5,
         "side_line": -9.5
-      }
+      },
+      "carried": true
     },
     {
       "id": 309833,
@@ -206,7 +211,8 @@
       "tue_line": -3.5,
       "tue_source": "splits",
       "move": 0.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 309978,
@@ -234,7 +240,8 @@
       "tue_line": 7.5,
       "tue_source": "splits",
       "move": 0.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 309985,
@@ -262,7 +269,8 @@
       "tue_line": -9.5,
       "tue_source": "splits",
       "move": 1.0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 310024,
@@ -290,7 +298,8 @@
       "tue_line": -7,
       "tue_source": "splits",
       "move": 2.5,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 310055,
@@ -318,7 +327,8 @@
       "tue_line": -14,
       "tue_source": "splits",
       "move": 0,
-      "flag": null
+      "flag": null,
+      "carried": true
     },
     {
       "id": 291009,
@@ -682,6 +692,32 @@
       "tue_line": -6.5,
       "tue_source": "splits",
       "move": 0.0,
+      "flag": null
+    },
+    {
+      "id": 310196,
+      "league": "NCAAF",
+      "season": 2026,
+      "an_week": 15,
+      "week_id": "2026-12-28",
+      "start_time": "2026-12-22T18:30:00.000Z",
+      "status": "scheduled",
+      "home": "Miami (OH) RedHawks",
+      "away": "Delaware Fightin Blue Hens",
+      "home_abbr": "M-OH",
+      "away_abbr": "DEL",
+      "line": -2.5,
+      "home_bets": null,
+      "home_money": null,
+      "away_bets": null,
+      "away_money": null,
+      "home_score": null,
+      "away_score": null,
+      "splash_line": null,
+      "dk_at_splash": null,
+      "tue_line": null,
+      "tue_source": null,
+      "move": null,
       "flag": null
     }
   ]

@@ -16194,9 +16194,9 @@
     "away_money": 59,
     "frozen_at": "2026-12-05T08:50:02+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 13,
+    "away_score": 10,
+    "final": true
   },
   "NFL:291021": {
     "league": "NFL",

@@ -434,7 +434,7 @@
   {
     "week": 9,
     "wager": "1",
-    "pick": "WNF:",
+    "pick": "WNF: Golden Receptions & Kraft Receiving",
     "amount": 20.0,
     "payout": 0.0,
     "net": -20.0,
@@ -493,5 +493,41 @@
     "payout": 0.0,
     "net": -29.14,
     "total": -17.0
+  },
+  {
+    "week": 9,
+    "wager": "1",
+    "pick": "TNF: Kyren Receiving and Walker Receiving",
+    "amount": 20.0,
+    "payout": 0.0,
+    "net": -20.0,
+    "total": -20.0
+  },
+  {
+    "week": 9,
+    "wager": "2",
+    "pick": "Thanksgiving 1",
+    "amount": null,
+    "payout": null,
+    "net": null,
+    "total": null
+  },
+  {
+    "week": 9,
+    "wager": "3",
+    "pick": "Thanksgiving 2",
+    "amount": null,
+    "payout": null,
+    "net": null,
+    "total": null
+  },
+  {
+    "week": 9,
+    "wager": "4",
+    "pick": "Thanksgivign 3",
+    "amount": null,
+    "payout": null,
+    "net": null,
+    "total": null
   }
 ]

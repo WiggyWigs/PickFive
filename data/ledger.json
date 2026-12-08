@@ -3175,5 +3175,167 @@
     "payout": 72.27,
     "net": 52.27,
     "type": "wager"
+  },
+  {
+    "date": "11/30/2026",
+    "name": "Billy",
+    "bet": "Indiana -13.5",
+    "bet_amount": 50.0,
+    "payout": 0.0,
+    "net": -50.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/3/2026",
+    "name": "Billy",
+    "bet": "Week 9 Bank Builder Seed",
+    "bet_amount": 20.0,
+    "payout": 0.0,
+    "net": -20.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/3/2026",
+    "name": "Carlos",
+    "bet": "Week 9 Bank Builder Seed",
+    "bet_amount": 20.0,
+    "payout": 0.0,
+    "net": -20.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/3/2026",
+    "name": "Robert",
+    "bet": "Week 9 Bank Builder Seed",
+    "bet_amount": 10.0,
+    "payout": 0.0,
+    "net": -10.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/3/2026",
+    "name": "Billy",
+    "bet": "Corum and Walker 1Q TDs",
+    "bet_amount": 10.0,
+    "payout": 0.0,
+    "net": -10.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/4/2026",
+    "name": "Billy",
+    "bet": "3 Team over Parlay",
+    "bet_amount": 10.0,
+    "payout": 32.55,
+    "net": 22.55,
+    "type": "wager"
+  },
+  {
+    "date": "12/4/2026",
+    "name": "Carlos",
+    "bet": "3 Team over Parlay",
+    "bet_amount": 10.0,
+    "payout": 32.55,
+    "net": 22.55,
+    "type": "wager"
+  },
+  {
+    "date": "12/4/2026",
+    "name": "Kevin",
+    "bet": "3 Team over Parlay",
+    "bet_amount": 10.0,
+    "payout": 32.55,
+    "net": 22.55,
+    "type": "wager"
+  },
+  {
+    "date": "12/4/2026",
+    "name": "Billy",
+    "bet": "1Q over Parlay",
+    "bet_amount": 10.0,
+    "payout": 0.0,
+    "net": -10.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/4/2026",
+    "name": "Carlos",
+    "bet": "1Q over Parlay",
+    "bet_amount": 10.0,
+    "payout": 0.0,
+    "net": -10.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/4/2026",
+    "name": "Kevin",
+    "bet": "1Q over Parlay",
+    "bet_amount": 10.0,
+    "payout": 0.0,
+    "net": -10.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/4/2026",
+    "name": "Billy",
+    "bet": "CFP Parlay",
+    "bet_amount": 10.0,
+    "payout": 0.0,
+    "net": -10.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/4/2026",
+    "name": "Carlos",
+    "bet": "CFP Parlay",
+    "bet_amount": 10.0,
+    "payout": 0.0,
+    "net": -10.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/4/2026",
+    "name": "Kevin",
+    "bet": "CFP Parlay",
+    "bet_amount": 10.0,
+    "payout": 0.0,
+    "net": -10.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/5/2026",
+    "name": "Billy",
+    "bet": "Indiana 2H -6.5",
+    "bet_amount": 17.41,
+    "payout": 32.54,
+    "net": 15.13,
+    "type": "wager"
+  },
+  {
+    "date": "12/5/2026",
+    "name": "Carlos",
+    "bet": "Indiana 2H -6.5",
+    "bet_amount": 17.41,
+    "payout": 32.54,
+    "net": 15.13,
+    "type": "wager"
+  },
+  {
+    "date": "12/5/2026",
+    "name": "Billy",
+    "bet": "Georgia 2H -2.5",
+    "bet_amount": 10.0,
+    "payout": 17.41,
+    "net": 7.41,
+    "type": "wager"
+  },
+  {
+    "date": "12/5/2026",
+    "name": "Carlos",
+    "bet": "Georgia 2H -2.5",
+    "bet_amount": 10.0,
+    "payout": 17.41,
+    "net": 7.41,
+    "type": "wager"
   }
 ]

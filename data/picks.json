@@ -2248,5 +2248,55 @@
     "fav_dog": "Underdog",
     "spread": 3.5,
     "result": "W"
+  },
+  {
+    "year": 2026,
+    "week": "13",
+    "person": "Carlos/Patrick",
+    "team_picked": "Titans",
+    "home_away": "Home",
+    "fav_dog": "Underdog",
+    "spread": 5.5,
+    "result": "W"
+  },
+  {
+    "year": 2026,
+    "week": "13",
+    "person": "Greg",
+    "team_picked": "Bills",
+    "home_away": "Away",
+    "fav_dog": "Favorite",
+    "spread": -9.5,
+    "result": "L"
+  },
+  {
+    "year": 2026,
+    "week": "13",
+    "person": "Robert",
+    "team_picked": "Texas",
+    "home_away": "Away",
+    "fav_dog": "Underdog",
+    "spread": 9.5,
+    "result": "L"
+  },
+  {
+    "year": 2026,
+    "week": "13",
+    "person": "Robert",
+    "team_picked": "Utah",
+    "home_away": "Home",
+    "fav_dog": "Favorite",
+    "spread": -2.5,
+    "result": "L"
+  },
+  {
+    "year": 2026,
+    "week": "13",
+    "person": "Billy",
+    "team_picked": "Indiana",
+    "home_away": "Home",
+    "fav_dog": "Favorite",
+    "spread": -14.5,
+    "result": "L"
   }
 ]

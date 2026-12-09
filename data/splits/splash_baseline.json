@@ -1,30 +1,88 @@
 {
-  "copied_at": "2026-12-02T00:40:07.914Z",
-  "captured_at": "2026-12-02T00:41:09+00:00",
+  "copied_at": "2026-12-09T00:19:19.542Z",
+  "captured_at": "2026-12-09T00:20:21+00:00",
   "lines": {
-    "NFL:291008": 2.5,
-    "NFL:291009": -7,
-    "NFL:291010": 5.5,
-    "NFL:291011": 6.5,
-    "NFL:291012": 5.5,
-    "NFL:291013": -3.5,
-    "NFL:291014": 6.5,
-    "NFL:291015": 6.5,
-    "NFL:291016": -16.5,
-    "NFL:291017": 4.5,
-    "NFL:291018": 9.5,
-    "NFL:291019": -6.5,
-    "NFL:291020": 2.5,
-    "NFL:291021": -6.5,
-    "NCAAF:309831": -13.5,
-    "NCAAF:310022": -2.5,
-    "NCAAF:309832": -16.5,
-    "NCAAF:309973": -2.5,
-    "NCAAF:310091": -7,
-    "NCAAF:309833": -3.5,
-    "NCAAF:309978": 7.5,
-    "NCAAF:309985": -9.5,
-    "NCAAF:310024": -7,
-    "NCAAF:310055": 14
+    "NFL:291022": 4.5,
+    "NFL:291023": 3,
+    "NFL:291024": 2.5,
+    "NFL:291025": -2.5,
+    "NFL:291026": -7.5,
+    "NFL:291027": -5.5,
+    "NFL:291028": -3,
+    "NFL:291029": 16.5,
+    "NFL:291030": -4.5,
+    "NFL:291034": 2.5,
+    "NFL:291031": -3,
+    "NFL:291032": -5.5,
+    "NFL:291033": -7,
+    "NFL:291035": 2.5,
+    "NFL:291036": -6.5,
+    "NCAAF:290431": 2.5
+  },
+  "teams": {
+    "NFL:291022": [
+      "New England Patriots",
+      "Minnesota Vikings"
+    ],
+    "NFL:291023": [
+      "New York Jets",
+      "Denver Broncos"
+    ],
+    "NFL:291024": [
+      "Washington Commanders",
+      "Houston Texans"
+    ],
+    "NFL:291025": [
+      "Baltimore Ravens",
+      "Tampa Bay Buccaneers"
+    ],
+    "NFL:291026": [
+      "Detroit Lions",
+      "Tennessee Titans"
+    ],
+    "NFL:291027": [
+      "Carolina Panthers",
+      "New Orleans Saints"
+    ],
+    "NFL:291028": [
+      "Philadelphia Eagles",
+      "Indianapolis Colts"
+    ],
+    "NFL:291029": [
+      "Miami Dolphins",
+      "Chicago Bears"
+    ],
+    "NFL:291030": [
+      "Cleveland Browns",
+      "Atlanta Falcons"
+    ],
+    "NFL:291034": [
+      "Cincinnati Bengals",
+      "Kansas City Chiefs"
+    ],
+    "NFL:291031": [
+      "Las Vegas Raiders",
+      "Los Angeles Chargers"
+    ],
+    "NFL:291032": [
+      "San Francisco 49ers",
+      "Los Angeles Rams"
+    ],
+    "NFL:291033": [
+      "Seattle Seahawks",
+      "New York Giants"
+    ],
+    "NFL:291035": [
+      "Green Bay Packers",
+      "Buffalo Bills"
+    ],
+    "NFL:291036": [
+      "Jacksonville Jaguars",
+      "Pittsburgh Steelers"
+    ],
+    "NCAAF:290431": [
+      "Army Black Knights",
+      "Navy Midshipmen"
+    ]
   }
 }

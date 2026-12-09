@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-08T23:55:54+00:00",
+  "pulled_at": "2026-12-09T00:20:21+00:00",
   "games": [
     {
       "id": 310196,
@@ -313,7 +313,7 @@
       "away": "Duke Blue Devils",
       "home_abbr": "ARI",
       "away_abbr": "DUKE",
-      "line": -5.5,
+      "line": -4.5,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,

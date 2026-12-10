@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-10T17:04:27+00:00",
+  "pulled_at": "2026-12-10T20:38:09+00:00",
   "games": [
     {
       "id": 310355,
@@ -73,7 +73,7 @@
       "away": "Louisville Cardinals",
       "home_abbr": "AUB",
       "away_abbr": "LOU",
-      "line": -7,
+      "line": -7.5,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,

@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-10T17:04:27+00:00",
+  "pulled_at": "2026-12-10T20:38:09+00:00",
   "games": [
     {
       "id": 310196,
@@ -53,7 +53,7 @@
       "away": "Arizona State Sun Devils",
       "home_abbr": "WASH",
       "away_abbr": "ASU",
-      "line": -4.5,
+      "line": -5.5,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,

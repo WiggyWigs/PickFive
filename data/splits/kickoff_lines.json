@@ -8547,6 +8547,18 @@
     "home": "Seattle Seahawks",
     "start_time": "2026-12-08T01:15:00.000Z"
   },
+  "NFL:291022": {
+    "line": 4.5,
+    "home_bets": 39,
+    "home_money": 36,
+    "away_bets": 61,
+    "away_money": 64,
+    "frozen_at": "2026-12-10T20:38:09+00:00",
+    "frozen_for": "kickoff",
+    "away": "Minnesota Vikings",
+    "home": "New England Patriots",
+    "start_time": "2026-12-11T01:15:00.000Z"
+  },
   "NFL:291123": {
     "line": 3,
     "home_bets": 32,

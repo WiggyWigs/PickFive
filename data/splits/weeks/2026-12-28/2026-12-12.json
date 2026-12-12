@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-12T13:29:01+00:00",
+  "pulled_at": "2026-12-12T20:27:53+00:00",
   "games": [
     {
       "id": 310196,
@@ -253,7 +253,7 @@
       "away": "Marshall Thundering Herd",
       "home_abbr": "CMU",
       "away_abbr": "MRSH",
-      "line": 2.5,
+      "line": 3,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,

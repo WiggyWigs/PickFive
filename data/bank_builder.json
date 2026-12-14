@@ -495,7 +495,7 @@
     "total": -17.0
   },
   {
-    "week": 9,
+    "week": 11,
     "wager": "1",
     "pick": "TNF: Kyren Receiving and Walker Receiving",
     "amount": 20.0,
@@ -504,27 +504,45 @@
     "total": -20.0
   },
   {
-    "week": 9,
+    "week": 12,
+    "wager": "1",
+    "pick": "TNF: Jefferson 60 & Hockenson 30",
+    "amount": 20.0,
+    "payout": 35.38,
+    "net": 15.38,
+    "total": 15.38
+  },
+  {
+    "week": 12,
     "wager": "2",
-    "pick": "Thanksgiving 1",
+    "pick": "NFL 1:00",
     "amount": null,
     "payout": null,
     "net": null,
     "total": null
   },
   {
-    "week": 9,
+    "week": 12,
     "wager": "3",
-    "pick": "Thanksgiving 2",
+    "pick": "NFL 4:00",
     "amount": null,
     "payout": null,
     "net": null,
     "total": null
   },
   {
-    "week": 9,
+    "week": 12,
     "wager": "4",
-    "pick": "Thanksgivign 3",
+    "pick": "SNF",
+    "amount": null,
+    "payout": null,
+    "net": null,
+    "total": null
+  },
+  {
+    "week": 12,
+    "wager": "5",
+    "pick": "MNF",
     "amount": null,
     "payout": null,
     "net": null,

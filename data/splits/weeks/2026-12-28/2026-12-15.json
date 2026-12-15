@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-15T19:16:26+00:00",
+  "pulled_at": "2026-12-15T21:32:51+00:00",
   "games": [
     {
       "id": 310196,
@@ -54,9 +54,9 @@
       "home_abbr": "WASH",
       "away_abbr": "ASU",
       "line": -6,
-      "home_bets": 68,
+      "home_bets": 67,
       "home_money": 80,
-      "away_bets": 32,
+      "away_bets": 33,
       "away_money": 20,
       "home_score": null,
       "away_score": null
@@ -94,10 +94,10 @@
       "home_abbr": "AFA",
       "away_abbr": "UTSA",
       "line": -8.5,
-      "home_bets": 20,
-      "home_money": 58,
-      "away_bets": 80,
-      "away_money": 42,
+      "home_bets": 21,
+      "home_money": 59,
+      "away_bets": 79,
+      "away_money": 41,
       "home_score": null,
       "away_score": null
     },

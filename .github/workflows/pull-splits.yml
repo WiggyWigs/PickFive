@@ -44,8 +44,12 @@ jobs:
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
 
+      # ref: main, not the commit the run was started on: a run that waited
+      # in the concurrency queue must build on the pull that finished ahead of it.
       - uses: actions/checkout@v4
         if: steps.window.outputs.skip != 'true'
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         if: steps.window.outputs.skip != 'true'
@@ -63,15 +67,31 @@ jobs:
         run: python scripts/fetch_splits.py
 
       # Rebase before pushing: the other sync workflows push to the same
-      # branch, and this job only ever touches data/splits/, so a rebase
-      # can't conflict with them.
+      # branch but never touch data/splits/. If main moved under us with
+      # another splits pull anyway, drop our snapshot and redo the pull on
+      # top of it instead of failing on a data-file conflict.
       - name: Commit snapshot
         if: steps.window.outputs.skip != 'true'
+        env:
+          SPLASH_LINES_CSV_URL: ${{ vars.SPLASH_LINES_CSV_URL }}
+          PULL_SOURCE: ${{ inputs.source }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/splits/
           git diff --staged --quiet && exit 0
           git commit -m "Pull splits ($(date -u +%F))"
-          git pull --rebase
-          git push
+          for i in 1 2 3; do
+            if git pull --rebase; then
+              git push && exit 0
+            else
+              git rebase --abort
+              git reset --hard origin/main
+              python scripts/fetch_splits.py
+              git add data/splits/
+              git diff --staged --quiet && exit 0
+              git commit -m "Pull splits ($(date -u +%F))"
+            fi
+            sleep 5
+          done
+          exit 1

@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-17T22:40:51+00:00",
+  "pulled_at": "2026-12-18T01:58:21+00:00",
   "games": [
     {
       "id": 310355,
@@ -74,9 +74,9 @@
       "home_abbr": "AUB",
       "away_abbr": "LOU",
       "line": -7,
-      "home_bets": 54,
+      "home_bets": 55,
       "home_money": 88,
-      "away_bets": 46,
+      "away_bets": 45,
       "away_money": 12,
       "home_score": null,
       "away_score": null

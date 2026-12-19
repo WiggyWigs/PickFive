@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-19T18:09:02+00:00",
+  "pulled_at": "2026-12-19T21:54:41+00:00",
   "games": [
     {
       "id": 291037,
@@ -40,8 +40,8 @@
       "home_money": 7,
       "away_bets": 88,
       "away_money": 93,
-      "home_score": null,
-      "away_score": null,
+      "home_score": 0,
+      "away_score": 0,
       "frozen_at": "2026-12-19T14:39:14+00:00",
       "frozen_for": "lock"
     },
@@ -492,7 +492,7 @@
       "an_week": 16,
       "week_id": "2026-12-21",
       "start_time": "2026-12-19T17:00:00.000Z",
-      "status": "inprogress",
+      "status": "complete",
       "home": "Tennessee Volunteers",
       "away": "Iowa Hawkeyes",
       "home_abbr": "TENN",
@@ -502,8 +502,8 @@
       "home_money": 57,
       "away_bets": 42,
       "away_money": 43,
-      "home_score": 0,
-      "away_score": 16,
+      "home_score": 24,
+      "away_score": 25,
       "frozen_at": "2026-12-19T14:39:14+00:00",
       "frozen_for": "lock"
     },
@@ -514,7 +514,7 @@
       "an_week": 16,
       "week_id": "2026-12-21",
       "start_time": "2026-12-19T20:30:00.000Z",
-      "status": "scheduled",
+      "status": "inprogress",
       "home": "Texas Longhorns",
       "away": "Boise State Broncos",
       "home_abbr": "TEX",
@@ -524,8 +524,8 @@
       "home_money": 28,
       "away_bets": 59,
       "away_money": 72,
-      "home_score": null,
-      "away_score": null,
+      "home_score": 14,
+      "away_score": 0,
       "frozen_at": "2026-12-19T14:39:14+00:00",
       "frozen_for": "lock"
     },

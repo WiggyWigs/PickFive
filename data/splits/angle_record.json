@@ -12966,9 +12966,9 @@
     "away_money": 43,
     "frozen_at": "2026-12-19T14:39:14+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 24,
+    "away_score": 25,
+    "final": true
   },
   "NCAAF:310325": {
     "league": "NCAAF",

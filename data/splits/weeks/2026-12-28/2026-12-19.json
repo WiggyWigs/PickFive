@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-19T17:28:36+00:00",
+  "pulled_at": "2026-12-19T18:09:02+00:00",
   "games": [
     {
       "id": 310196,
@@ -34,9 +34,9 @@
       "home_abbr": "GASO",
       "away_abbr": "TOL",
       "line": -10.5,
-      "home_bets": 26,
+      "home_bets": 27,
       "home_money": 46,
-      "away_bets": 74,
+      "away_bets": 73,
       "away_money": 54,
       "home_score": null,
       "away_score": null
@@ -154,9 +154,9 @@
       "home_abbr": "TULN",
       "away_abbr": "WYO",
       "line": 2.5,
-      "home_bets": 59,
+      "home_bets": 58,
       "home_money": 32,
-      "away_bets": 41,
+      "away_bets": 42,
       "away_money": 68,
       "home_score": null,
       "away_score": null
@@ -215,9 +215,9 @@
       "away_abbr": "JMU",
       "line": 5.5,
       "home_bets": 63,
-      "home_money": 49,
+      "home_money": 50,
       "away_bets": 37,
-      "away_money": 51,
+      "away_money": 50,
       "home_score": null,
       "away_score": null
     },
@@ -314,10 +314,10 @@
       "home_abbr": "ARI",
       "away_abbr": "DUKE",
       "line": -5.5,
-      "home_bets": 61,
-      "home_money": 84,
-      "away_bets": 39,
-      "away_money": 16,
+      "home_bets": 60,
+      "home_money": 85,
+      "away_bets": 40,
+      "away_money": 15,
       "home_score": null,
       "away_score": null
     }

@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-20T15:11:02+00:00",
+  "pulled_at": "2026-12-20T20:29:06+00:00",
   "games": [
     {
       "id": 310355,
@@ -35,9 +35,9 @@
       "away_abbr": "OKST",
       "line": -2.5,
       "home_bets": 28,
-      "home_money": 48,
+      "home_money": 47,
       "away_bets": 72,
-      "away_money": 52,
+      "away_money": 53,
       "home_score": null,
       "away_score": null
     },
@@ -214,10 +214,10 @@
       "home_abbr": "ND",
       "away_abbr": "IOWA",
       "line": -10,
-      "home_bets": 15,
-      "home_money": 12,
-      "away_bets": 85,
-      "away_money": 88,
+      "home_bets": 14,
+      "home_money": 10,
+      "away_bets": 86,
+      "away_money": 90,
       "home_score": null,
       "away_score": null
     },
@@ -234,9 +234,9 @@
       "home_abbr": "UGA",
       "away_abbr": "BYU",
       "line": -17.5,
-      "home_bets": 47,
+      "home_bets": 48,
       "home_money": 53,
-      "away_bets": 53,
+      "away_bets": 52,
       "away_money": 47,
       "home_score": null,
       "away_score": null
@@ -253,7 +253,7 @@
       "away": "Texas Longhorns",
       "home_abbr": "WF",
       "away_abbr": "TEX",
-      "line": 3.5,
+      "line": 3,
       "home_bets": null,
       "home_money": null,
       "away_bets": null,

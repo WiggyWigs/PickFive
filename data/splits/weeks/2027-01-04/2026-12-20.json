@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-20T09:03:23+00:00",
+  "pulled_at": "2026-12-20T15:11:02+00:00",
   "games": [
     {
       "id": 310355,
@@ -55,9 +55,9 @@
       "away_abbr": "HOU",
       "line": -3.5,
       "home_bets": 61,
-      "home_money": 31,
+      "home_money": 30,
       "away_bets": 39,
-      "away_money": 69,
+      "away_money": 70,
       "home_score": null,
       "away_score": null
     },
@@ -214,10 +214,10 @@
       "home_abbr": "ND",
       "away_abbr": "IOWA",
       "line": -10,
-      "home_bets": null,
-      "home_money": null,
-      "away_bets": null,
-      "away_money": null,
+      "home_bets": 15,
+      "home_money": 12,
+      "away_bets": 85,
+      "away_money": 88,
       "home_score": null,
       "away_score": null
     },
@@ -234,10 +234,10 @@
       "home_abbr": "UGA",
       "away_abbr": "BYU",
       "line": -17.5,
-      "home_bets": 48,
-      "home_money": 54,
-      "away_bets": 52,
-      "away_money": 46,
+      "home_bets": 47,
+      "home_money": 53,
+      "away_bets": 53,
+      "away_money": 47,
       "home_score": null,
       "away_score": null
     },

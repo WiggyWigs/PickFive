@@ -17137,9 +17137,9 @@
     "away_money": 51,
     "frozen_at": "2026-12-19T14:39:14+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 30,
+    "away_score": 23,
+    "final": true
   },
   "NFL:291050": {
     "league": "NFL",
@@ -17160,9 +17160,9 @@
     "away_money": 76,
     "frozen_at": "2026-12-19T14:39:14+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 30,
+    "away_score": 31,
+    "final": true
   },
   "NFL:291051": {
     "league": "NFL",
@@ -17183,9 +17183,9 @@
     "away_money": 76,
     "frozen_at": "2026-12-19T14:39:14+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 24,
+    "away_score": 27,
+    "final": true
   },
   "NFL:291052": {
     "league": "NFL",

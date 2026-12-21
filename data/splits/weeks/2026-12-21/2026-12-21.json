@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-21T06:57:13+00:00",
+  "pulled_at": "2026-12-21T16:41:01+00:00",
   "games": [
     {
       "id": 291037,
@@ -558,7 +558,7 @@
       "an_week": 16,
       "week_id": "2026-12-21",
       "start_time": "2026-12-21T16:00:00.000Z",
-      "status": "scheduled",
+      "status": "inprogress",
       "home": "Middle Tennessee Blue Raiders",
       "away": "Appalachian State Mountaineers",
       "home_abbr": "MTSU",
@@ -568,8 +568,8 @@
       "home_money": 20,
       "away_bets": 59,
       "away_money": 80,
-      "home_score": null,
-      "away_score": null,
+      "home_score": 0,
+      "away_score": 10,
       "frozen_at": "2026-12-19T14:39:14+00:00",
       "frozen_for": "lock"
     },

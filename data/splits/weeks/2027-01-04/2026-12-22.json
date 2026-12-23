@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-23T01:59:09+00:00",
+  "pulled_at": "2026-12-23T03:07:56+00:00",
   "games": [
     {
       "id": 310355,
@@ -35,9 +35,9 @@
       "away_abbr": "OKST",
       "line": -2.5,
       "home_bets": 32,
-      "home_money": 50,
+      "home_money": 51,
       "away_bets": 68,
-      "away_money": 50,
+      "away_money": 49,
       "home_score": null,
       "away_score": null
     },
@@ -74,9 +74,9 @@
       "home_abbr": "AUB",
       "away_abbr": "LOU",
       "line": -7.5,
-      "home_bets": 63,
+      "home_bets": 62,
       "home_money": 90,
-      "away_bets": 37,
+      "away_bets": 38,
       "away_money": 10,
       "home_score": null,
       "away_score": null
@@ -95,9 +95,9 @@
       "away_abbr": "PSU",
       "line": -3,
       "home_bets": 68,
-      "home_money": 76,
+      "home_money": 77,
       "away_bets": 32,
-      "away_money": 24,
+      "away_money": 23,
       "home_score": null,
       "away_score": null
     },
@@ -134,9 +134,9 @@
       "home_abbr": "NEB",
       "away_abbr": "FLA",
       "line": 3,
-      "home_bets": 38,
+      "home_bets": 37,
       "home_money": 18,
-      "away_bets": 62,
+      "away_bets": 63,
       "away_money": 82,
       "home_score": null,
       "away_score": null
@@ -154,9 +154,9 @@
       "home_abbr": "UCLA",
       "away_abbr": "SMU",
       "line": -4.5,
-      "home_bets": 57,
+      "home_bets": 58,
       "home_money": 48,
-      "away_bets": 43,
+      "away_bets": 42,
       "away_money": 52,
       "home_score": null,
       "away_score": null
@@ -215,9 +215,9 @@
       "away_abbr": "IOWA",
       "line": -9.5,
       "home_bets": 28,
-      "home_money": 38,
+      "home_money": 40,
       "away_bets": 72,
-      "away_money": 62,
+      "away_money": 60,
       "home_score": null,
       "away_score": null
     },
@@ -254,9 +254,9 @@
       "home_abbr": "WF",
       "away_abbr": "TEX",
       "line": 3,
-      "home_bets": 70,
+      "home_bets": 73,
       "home_money": 79,
-      "away_bets": 30,
+      "away_bets": 27,
       "away_money": 21,
       "home_score": null,
       "away_score": null

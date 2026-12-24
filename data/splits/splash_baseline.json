@@ -1,143 +1,133 @@
 {
-  "copied_at": "2026-12-15T19:14:53.226Z",
-  "captured_at": "2026-12-15T19:16:26+00:00",
+  "copied_at": "2026-12-24T03:18:50.625Z",
+  "captured_at": "2026-12-24T03:50:10+00:00",
   "lines": {
-    "NFL:291037": 10.5,
-    "NFL:291038": 11.5,
-    "NFL:291039": -2.5,
-    "NFL:291040": -2.5,
-    "NFL:291041": -3,
-    "NFL:291042": 3.5,
-    "NFL:291043": -5.5,
-    "NFL:291044": -6.5,
-    "NFL:291045": -13.5,
-    "NFL:291046": -3.5,
-    "NFL:291047": -1.5,
-    "NFL:291048": 3.5,
-    "NFL:291049": -3.5,
-    "NFL:291050": 6.5,
-    "NFL:291051": -3.5,
-    "NFL:291052": -10.5,
-    "NCAAF:310341": -4,
-    "NCAAF:310342": 12.5,
-    "NCAAF:310343": 4,
-    "NCAAF:310344": 2.5,
-    "NCAAF:310330": -14,
-    "NCAAF:310322": -1.5,
-    "NCAAF:310324": -4.5,
-    "NCAAF:310325": -18.5,
-    "NCAAF:310323": -7,
-    "NCAAF:310345": 6,
-    "NCAAF:310331": -13.5
+    "NFL:291053": 7,
+    "NFL:291054": -3.5,
+    "NFL:291055": 3,
+    "NFL:291056": -3.5,
+    "NFL:291060": 7.5,
+    "NFL:291061": -7,
+    "NFL:291057": -2.5,
+    "NFL:291058": -3,
+    "NFL:291059": 4.5,
+    "NFL:291062": -6.5,
+    "NFL:291063": 3,
+    "NFL:291064": 3,
+    "NFL:291065": -3,
+    "NFL:291066": 3,
+    "NFL:291067": 3.5,
+    "NFL:291068": -6,
+    "NCAAF:310350": 1.5,
+    "NCAAF:310334": -3,
+    "NCAAF:310335": -2.5,
+    "NCAAF:310351": 4.5,
+    "NCAAF:310336": -6.5,
+    "NCAAF:310352": 3.5,
+    "NCAAF:310353": -3,
+    "NCAAF:310326": -1.5,
+    "NCAAF:310354": -5.5
   },
   "teams": {
-    "NFL:291037": [
-      "Los Angeles Chargers",
-      "San Francisco 49ers"
-    ],
-    "NFL:291038": [
+    "NFL:291053": [
       "Philadelphia Eagles",
-      "Seattle Seahawks"
+      "Houston Texans"
     ],
-    "NFL:291039": [
-      "Buffalo Bills",
-      "Chicago Bears"
+    "NFL:291054": [
+      "Chicago Bears",
+      "Green Bay Packers"
     ],
-    "NFL:291040": [
-      "Pittsburgh Steelers",
-      "Baltimore Ravens"
+    "NFL:291055": [
+      "Denver Broncos",
+      "Buffalo Bills"
     ],
-    "NFL:291041": [
-      "New York Giants",
-      "Cleveland Browns"
+    "NFL:291056": [
+      "Seattle Seahawks",
+      "Los Angeles Rams"
     ],
-    "NFL:291042": [
-      "Carolina Panthers",
+    "NFL:291060": [
+      "Indianapolis Colts",
       "Cincinnati Bengals"
     ],
-    "NFL:291043": [
-      "Washington Commanders",
-      "Atlanta Falcons"
-    ],
-    "NFL:291044": [
-      "Tampa Bay Buccaneers",
-      "New Orleans Saints"
-    ],
-    "NFL:291045": [
-      "Green Bay Packers",
-      "Miami Dolphins"
-    ],
-    "NFL:291046": [
-      "Houston Texans",
-      "Jacksonville Jaguars"
-    ],
-    "NFL:291047": [
-      "Tennessee Titans",
-      "Indianapolis Colts"
-    ],
-    "NFL:291048": [
-      "Arizona Cardinals",
-      "New York Jets"
-    ],
-    "NFL:291049": [
-      "Los Angeles Rams",
-      "Dallas Cowboys"
-    ],
-    "NFL:291050": [
-      "Las Vegas Raiders",
-      "Denver Broncos"
-    ],
-    "NFL:291051": [
+    "NFL:291061": [
       "Minnesota Vikings",
-      "Detroit Lions"
+      "Washington Commanders"
     ],
-    "NFL:291052": [
-      "Kansas City Chiefs",
+    "NFL:291057": [
+      "New York Jets",
       "New England Patriots"
     ],
-    "NCAAF:310341": [
-      "Tulsa Golden Hurricane",
-      "Kennesaw State Owls"
+    "NFL:291058": [
+      "Baltimore Ravens",
+      "Cleveland Browns"
     ],
-    "NCAAF:310342": [
-      "Buffalo Bulls",
-      "North Texas Mean Green"
+    "NFL:291059": [
+      "Miami Dolphins",
+      "Los Angeles Chargers"
     ],
-    "NCAAF:310343": [
-      "South Alabama Jaguars",
-      "Fresno State Bulldogs"
+    "NFL:291062": [
+      "New Orleans Saints",
+      "Arizona Cardinals"
     ],
-    "NCAAF:310344": [
-      "Florida Atlantic Owls",
-      "UConn Huskies"
+    "NFL:291063": [
+      "Atlanta Falcons",
+      "Tampa Bay Buccaneers"
     ],
-    "NCAAF:310330": [
-      "Alabama Crimson Tide",
-      "Cincinnati Bearcats"
+    "NFL:291064": [
+      "Pittsburgh Steelers",
+      "Carolina Panthers"
     ],
-    "NCAAF:310322": [
-      "BYU Cougars",
-      "Indiana Hoosiers"
+    "NFL:291065": [
+      "Las Vegas Raiders",
+      "Tennessee Titans"
     ],
-    "NCAAF:310324": [
-      "Tennessee Volunteers",
-      "Iowa Hawkeyes"
+    "NFL:291066": [
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
     ],
-    "NCAAF:310325": [
-      "Texas Longhorns",
-      "Boise State Broncos"
+    "NFL:291067": [
+      "Dallas Cowboys",
+      "Jacksonville Jaguars"
     ],
-    "NCAAF:310323": [
-      "Miami (FL) Hurricanes",
-      "Texas Tech Red Raiders"
+    "NFL:291068": [
+      "Detroit Lions",
+      "New York Giants"
     ],
-    "NCAAF:310345": [
-      "Middle Tennessee Blue Raiders",
-      "Appalachian State Mountaineers"
+    "NCAAF:310350": [
+      "Tulane Green Wave",
+      "Wyoming Cowboys"
     ],
-    "NCAAF:310331": [
-      "Texas State Bobcats",
-      "Western Michigan Broncos"
+    "NCAAF:310334": [
+      "UNLV Rebels",
+      "San Diego State Aztecs"
+    ],
+    "NCAAF:310335": [
+      "Northwestern Wildcats",
+      "Virginia Cavaliers"
+    ],
+    "NCAAF:310351": [
+      "Pittsburgh Panthers",
+      "James Madison Dukes"
+    ],
+    "NCAAF:310336": [
+      "North Carolina Tar Heels",
+      "Illinois Fighting Illini"
+    ],
+    "NCAAF:310352": [
+      "Central Michigan Chippewas",
+      "Marshall Thundering Herd"
+    ],
+    "NCAAF:310353": [
+      "UCF Knights",
+      "Minnesota Golden Gophers"
+    ],
+    "NCAAF:310326": [
+      "Virginia Tech Hokies",
+      "Army Black Knights"
+    ],
+    "NCAAF:310354": [
+      "Arizona Wildcats",
+      "Duke Blue Devils"
     ]
   }
 }

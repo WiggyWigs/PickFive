@@ -6940,6 +6940,18 @@
     "home": "Air Force Falcons",
     "start_time": "2026-12-23T22:30:00.000Z"
   },
+  "NCAAF:310334": {
+    "line": -6.5,
+    "home_bets": 71,
+    "home_money": 82,
+    "away_bets": 29,
+    "away_money": 18,
+    "frozen_at": "2026-12-24T23:21:39+00:00",
+    "frozen_for": "kickoff",
+    "away": "San Diego State Aztecs",
+    "home": "UNLV Rebels",
+    "start_time": "2026-12-25T00:00:00.000Z"
+  },
   "NCAAF:310341": {
     "line": -3.5,
     "home_bets": 41,
@@ -9158,6 +9170,18 @@
     "away": "New England Patriots",
     "home": "Kansas City Chiefs",
     "start_time": "2026-12-22T01:15:00.000Z"
+  },
+  "NFL:291053": {
+    "line": 6.5,
+    "home_bets": 36,
+    "home_money": 34,
+    "away_bets": 64,
+    "away_money": 66,
+    "frozen_at": "2026-12-24T23:21:39+00:00",
+    "frozen_for": "kickoff",
+    "away": "Houston Texans",
+    "home": "Philadelphia Eagles",
+    "start_time": "2026-12-25T01:15:00.000Z"
   },
   "NFL:291123": {
     "line": 3,

@@ -13127,9 +13127,9 @@
     "away_money": 18,
     "frozen_at": "2026-12-26T13:02:53+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 14,
+    "away_score": 35,
+    "final": true
   },
   "NCAAF:310341": {
     "league": "NCAAF",
@@ -13288,9 +13288,9 @@
     "away_money": 73,
     "frozen_at": "2026-12-26T13:02:53+00:00",
     "frozen_for": "lock",
-    "home_score": null,
-    "away_score": null,
-    "final": false
+    "home_score": 17,
+    "away_score": 31,
+    "final": true
   },
   "NCAAF:310352": {
     "league": "NCAAF",

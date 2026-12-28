@@ -3337,5 +3337,185 @@
     "payout": 17.41,
     "net": 7.41,
     "type": "wager"
+  },
+  {
+    "date": "12/10/2026",
+    "name": "Billy",
+    "bet": "Bank Bulder Seed Bet",
+    "bet_amount": 20.0,
+    "payout": 35.38,
+    "net": 15.38,
+    "type": "wager"
+  },
+  {
+    "date": "12/10/2026",
+    "name": "Carlos",
+    "bet": "Bank Bulder Seed Bet",
+    "bet_amount": 20.0,
+    "payout": 35.38,
+    "net": 15.38,
+    "type": "wager"
+  },
+  {
+    "date": "12/12/2026",
+    "name": "Billy",
+    "bet": "Navy ML",
+    "bet_amount": 20.0,
+    "payout": 0.0,
+    "net": -20.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/13/2026",
+    "name": "Billy",
+    "bet": "Bank Bulder Bet 1",
+    "bet_amount": 15.38,
+    "payout": 0.0,
+    "net": -15.38,
+    "type": "wager"
+  },
+  {
+    "date": "12/13/2026",
+    "name": "Carlos",
+    "bet": "Bank Bulder Bet 1",
+    "bet_amount": 15.38,
+    "payout": 0.0,
+    "net": -15.38,
+    "type": "wager"
+  },
+  {
+    "date": "12/13/2026",
+    "name": "Billy",
+    "bet": "Panthers -5.5",
+    "bet_amount": 20.0,
+    "payout": 38.01,
+    "net": 18.01,
+    "type": "wager"
+  },
+  {
+    "date": "12/14/2026",
+    "name": "Billy",
+    "bet": "Jaguars -1.5 2H",
+    "bet_amount": 20.0,
+    "payout": 38.18,
+    "net": 18.18,
+    "type": "wager"
+  },
+  {
+    "date": "12/14/2026",
+    "name": "Carlos",
+    "bet": "Jaguars -1.5 2H",
+    "bet_amount": 20.0,
+    "payout": 38.18,
+    "net": 18.18,
+    "type": "wager"
+  },
+  {
+    "date": "12/15/2026",
+    "name": "Carlos",
+    "bet": "Tulsa ML",
+    "bet_amount": 10.0,
+    "payout": 22.1,
+    "net": 12.1,
+    "type": "wager"
+  },
+  {
+    "date": "12/17/2026",
+    "name": "Billy",
+    "bet": "Bank Builder Seed Bet",
+    "bet_amount": 20.0,
+    "payout": 0.0,
+    "net": -20.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/17/2026",
+    "name": "Carlos",
+    "bet": "Bank Builder Seed Bet",
+    "bet_amount": 20.0,
+    "payout": 0.0,
+    "net": -20.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/17/2026",
+    "name": "Kevin",
+    "bet": "Bank Builder Seed Bet",
+    "bet_amount": 20.0,
+    "payout": 0.0,
+    "net": -20.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/18/2026",
+    "name": "Carlos",
+    "bet": "CFP: Indiana +3.5, Tenn -4, Miami ML, Texas -6.5",
+    "bet_amount": 20.0,
+    "payout": 0.0,
+    "net": -20.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/18/2026",
+    "name": "Billy",
+    "bet": "Boise State under 16.5",
+    "bet_amount": 20.0,
+    "payout": 0.0,
+    "net": -20.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/18/2026",
+    "name": "Billy",
+    "bet": "Texas -17.5",
+    "bet_amount": 20.0,
+    "payout": 37.85,
+    "net": 17.85,
+    "type": "wager"
+  },
+  {
+    "date": "12/18/2026",
+    "name": "Billy",
+    "bet": "Texas Tech/Miami Over 63.5",
+    "bet_amount": 20.0,
+    "payout": 39.04,
+    "net": 19.04,
+    "type": "wager"
+  },
+  {
+    "date": "12/25/2026",
+    "name": "Robert",
+    "bet": "Bears -2.5, Bill -3, Seahawks -2.5",
+    "bet_amount": 10.0,
+    "payout": 0.0,
+    "net": -10.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/25/2026",
+    "name": "Robert",
+    "bet": "Love 2 passing TDs, Bears ML, Jacobs 40, Odunze 40",
+    "bet_amount": 10.0,
+    "payout": 0.0,
+    "net": -10.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/25/2026",
+    "name": "Billy",
+    "bet": "Love 2 passing TDs, Bears ML, Jacobs 40, Odunze 40",
+    "bet_amount": 10.0,
+    "payout": 0.0,
+    "net": -10.0,
+    "type": "wager"
+  },
+  {
+    "date": "12/25/2026",
+    "name": "Carlos",
+    "bet": "Love 2 passing TDs, Bears ML, Jacobs 40, Odunze 40",
+    "bet_amount": 20.0,
+    "payout": 0.0,
+    "net": -20.0,
+    "type": "wager"
   }
 ]

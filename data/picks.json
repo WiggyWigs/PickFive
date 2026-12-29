@@ -2298,5 +2298,155 @@
     "fav_dog": "Favorite",
     "spread": -14.5,
     "result": "L"
+  },
+  {
+    "year": 2026,
+    "week": "14",
+    "person": "Carlos/Patrick",
+    "team_picked": "Raiders",
+    "home_away": "Home",
+    "fav_dog": "Favorite",
+    "spread": -3.5,
+    "result": "L"
+  },
+  {
+    "year": 2026,
+    "week": "14",
+    "person": "Kevin",
+    "team_picked": "Seahawks",
+    "home_away": "Home",
+    "fav_dog": "Favorite",
+    "spread": -7.5,
+    "result": "W"
+  },
+  {
+    "year": 2026,
+    "week": "14",
+    "person": "Robert",
+    "team_picked": "Falcons",
+    "home_away": "Away",
+    "fav_dog": "Underdog",
+    "spread": 4.5,
+    "result": "L"
+  },
+  {
+    "year": 2026,
+    "week": "14",
+    "person": "Kevin",
+    "team_picked": "Jets",
+    "home_away": "Home",
+    "fav_dog": "Underdog",
+    "spread": 2.5,
+    "result": "W"
+  },
+  {
+    "year": 2026,
+    "week": "14",
+    "person": "Billy",
+    "team_picked": "Panthers",
+    "home_away": "Home",
+    "fav_dog": "Favorite",
+    "spread": -5.5,
+    "result": "W"
+  },
+  {
+    "year": 2026,
+    "week": "15",
+    "person": "Carlos/Patrick",
+    "team_picked": "Bills",
+    "home_away": "Home",
+    "fav_dog": "Favorite",
+    "spread": -2.5,
+    "result": "W"
+  },
+  {
+    "year": 2026,
+    "week": "15",
+    "person": "Greg",
+    "team_picked": "Seahawks",
+    "home_away": "Away",
+    "fav_dog": "Favorite",
+    "spread": -10.5,
+    "result": "L"
+  },
+  {
+    "year": 2026,
+    "week": "15",
+    "person": "Robert",
+    "team_picked": "Miami",
+    "home_away": "Home",
+    "fav_dog": "Favorite",
+    "spread": -6.5,
+    "result": "L"
+  },
+  {
+    "year": 2026,
+    "week": "15",
+    "person": "Kevin",
+    "team_picked": "Iowa",
+    "home_away": "Away",
+    "fav_dog": "Underdog",
+    "spread": 4.5,
+    "result": "W"
+  },
+  {
+    "year": 2026,
+    "week": "15",
+    "person": "Billy",
+    "team_picked": "Texas",
+    "home_away": "Home",
+    "fav_dog": "Favorite",
+    "spread": -18.5,
+    "result": "W"
+  },
+  {
+    "year": 2026,
+    "week": "16",
+    "person": "Carlos/Patrick",
+    "team_picked": "Jaguars",
+    "home_away": "Away",
+    "fav_dog": "Favorite",
+    "spread": -3.5,
+    "result": "W"
+  },
+  {
+    "year": 2026,
+    "week": "16",
+    "person": "Greg",
+    "team_picked": "Panthers",
+    "home_away": "Away",
+    "fav_dog": "Favorite",
+    "spread": -2.5,
+    "result": "W"
+  },
+  {
+    "year": 2026,
+    "week": "16",
+    "person": "Robert",
+    "team_picked": "Bears",
+    "home_away": "Home",
+    "fav_dog": "Favorite",
+    "spread": -3.5,
+    "result": "L"
+  },
+  {
+    "year": 2026,
+    "week": "16",
+    "person": "Kevin",
+    "team_picked": "Chargers",
+    "home_away": "Away",
+    "fav_dog": "Favorite",
+    "spread": -4.5,
+    "result": "L"
+  },
+  {
+    "year": 2026,
+    "week": "16",
+    "person": "Billy",
+    "team_picked": "Seahawks",
+    "home_away": "Home",
+    "fav_dog": "Favorite",
+    "spread": -3.5,
+    "result": "W"
   }
 ]

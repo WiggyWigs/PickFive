@@ -7012,6 +7012,30 @@
     "home": "North Carolina Tar Heels",
     "start_time": "2026-12-26T20:30:00.000Z"
   },
+  "NCAAF:310337": {
+    "line": -14.5,
+    "home_bets": 54,
+    "home_money": 73,
+    "away_bets": 46,
+    "away_money": 27,
+    "frozen_at": "2026-12-30T12:35:20+00:00",
+    "frozen_for": "kickoff",
+    "away": "Louisville Cardinals",
+    "home": "Auburn Tigers",
+    "start_time": "2026-12-30T16:30:00.000Z"
+  },
+  "NCAAF:310338": {
+    "line": -1.5,
+    "home_bets": 64,
+    "home_money": 54,
+    "away_bets": 36,
+    "away_money": 46,
+    "frozen_at": "2026-12-30T12:35:20+00:00",
+    "frozen_for": "kickoff",
+    "away": "Penn State Nittany Lions",
+    "home": "Kentucky Wildcats",
+    "start_time": "2026-12-30T20:00:00.000Z"
+  },
   "NCAAF:310341": {
     "line": -3.5,
     "home_bets": 41,

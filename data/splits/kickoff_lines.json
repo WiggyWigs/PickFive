@@ -7036,6 +7036,18 @@
     "home": "Kentucky Wildcats",
     "start_time": "2026-12-30T20:00:00.000Z"
   },
+  "NCAAF:310339": {
+    "line": 2.5,
+    "home_bets": 31,
+    "home_money": 61,
+    "away_bets": 69,
+    "away_money": 39,
+    "frozen_at": "2026-12-31T10:17:50+00:00",
+    "frozen_for": "kickoff",
+    "away": "Florida Gators",
+    "home": "Nebraska Cornhuskers",
+    "start_time": "2026-12-31T17:00:00.000Z"
+  },
   "NCAAF:310341": {
     "line": -3.5,
     "home_bets": 41,

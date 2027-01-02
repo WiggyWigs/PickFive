@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2027-01-02T07:34:12+00:00",
+  "pulled_at": "2027-01-02T15:59:26+00:00",
   "games": [
     {
       "id": 310817,
@@ -13,11 +13,11 @@
       "away": "Notre Dame Fighting Irish",
       "home_abbr": "UTAH",
       "away_abbr": "ND",
-      "line": 6,
-      "home_bets": null,
-      "home_money": null,
-      "away_bets": null,
-      "away_money": null,
+      "line": 5.5,
+      "home_bets": 73,
+      "home_money": 79,
+      "away_bets": 27,
+      "away_money": 21,
       "home_score": null,
       "away_score": null
     }

@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2027-01-02T07:34:12+00:00",
+  "pulled_at": "2027-01-02T15:59:26+00:00",
   "games": [
     {
       "id": 291069,
@@ -41,7 +41,9 @@
       "away_bets": 43,
       "away_money": 48,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 291079,
@@ -61,7 +63,9 @@
       "away_bets": 85,
       "away_money": 80,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 291070,
@@ -81,7 +85,9 @@
       "away_bets": 29,
       "away_money": 22,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 291071,
@@ -101,7 +107,9 @@
       "away_bets": 44,
       "away_money": 49,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 291072,
@@ -121,7 +129,9 @@
       "away_bets": 59,
       "away_money": 60,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 291074,
@@ -141,7 +151,9 @@
       "away_bets": 64,
       "away_money": 65,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 291075,
@@ -161,7 +173,9 @@
       "away_bets": 72,
       "away_money": 74,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 291076,
@@ -181,7 +195,9 @@
       "away_bets": 49,
       "away_money": 54,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 291077,
@@ -201,7 +217,9 @@
       "away_bets": 55,
       "away_money": 64,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 291078,
@@ -221,7 +239,9 @@
       "away_bets": 38,
       "away_money": 48,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 291081,
@@ -241,7 +261,9 @@
       "away_bets": 78,
       "away_money": 80,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 291082,
@@ -261,7 +283,9 @@
       "away_bets": 83,
       "away_money": 78,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 291083,
@@ -281,7 +305,9 @@
       "away_bets": 30,
       "away_money": 33,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 291080,
@@ -301,7 +327,9 @@
       "away_bets": 75,
       "away_money": 73,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 291084,
@@ -321,7 +349,9 @@
       "away_bets": 30,
       "away_money": 31,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 310355,
@@ -605,7 +635,9 @@
       "away_bets": 72,
       "away_money": 81,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 310359,
@@ -625,7 +657,9 @@
       "away_bets": 57,
       "away_money": 89,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 310657,
@@ -645,7 +679,9 @@
       "away_bets": 40,
       "away_money": 37,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 310360,
@@ -665,7 +701,9 @@
       "away_bets": 41,
       "away_money": 26,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     },
     {
       "id": 310340,
@@ -685,7 +723,9 @@
       "away_bets": 31,
       "away_money": 17,
       "home_score": null,
-      "away_score": null
+      "away_score": null,
+      "frozen_at": "2027-01-02T07:34:12+00:00",
+      "frozen_for": "lock"
     }
   ]
 }

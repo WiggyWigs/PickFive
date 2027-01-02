@@ -7264,6 +7264,18 @@
     "home": "Missouri Tigers",
     "start_time": "2027-01-01T00:30:00.000Z"
   },
+  "NCAAF:310619": {
+    "line": -17.5,
+    "home_bets": 49,
+    "home_money": 47,
+    "away_bets": 51,
+    "away_money": 53,
+    "frozen_at": "2027-01-01T17:08:57+00:00",
+    "frozen_for": "kickoff",
+    "away": "BYU Cougars",
+    "home": "Georgia Bulldogs",
+    "start_time": "2027-01-01T21:00:00.000Z"
+  },
   "NCAAF:310652": {
     "line": -10.5,
     "home_bets": 45,
